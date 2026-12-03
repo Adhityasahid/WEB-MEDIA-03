@@ -1,0 +1,2214 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prudent Media 003 | PruMedia — Creative Student Agency</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        pru: {
+                            navy: '#0F223D',
+                            dark: '#172B4D',
+                            cyan: '#00A8C6',
+                            lime: '#8CC63F',
+                            orange: '#F7941D',
+                            coral: '#ED1C24',
+                            slate: '#F8FAFC'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom subtle animations and glassmorphism utilities */
+        .bg-mesh {
+            background-color: #F8FAFC;
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(0, 168, 198, 0.08) 0px, transparent 50%),
+                radial-gradient(at 100% 0%, rgba(140, 198, 63, 0.08) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(247, 148, 29, 0.06) 0px, transparent 50%);
+        }
+        .pru-gradient-bar {
+            background: linear-gradient(90deg, #00A8C6 0%, #8CC63F 45%, #F7941D 80%, #ED1C24 100%);
+        }
+        .card-hover {
+            transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 16px 32px -12px rgba(15, 34, 61, 0.12);
+        }
+        /* Hide scrollbar for horizontal filter pills on mobile */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        /* ID Card Name Tag Styling matching Prudent Media 03 Template */
+        .id-card-bg {
+            background: linear-gradient(155deg, #2d266b 0%, #373085 55%, #231d54 100%);
+        }
+        .id-vertical-text {
+            writing-mode: vertical-rl;
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+<body class="bg-mesh text-slate-800 antialiased selection:bg-pru-cyan selection:text-white">
+
+    <!-- Top Brand Ribbon Accent -->
+    <div class="h-1.5 w-full pru-gradient-bar fixed top-0 left-0 z-50"></div>
+
+    <!-- Sticky Navbar -->
+    <header class="sticky top-1.5 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Custom SVG Recreation of Prudent Media Logo -->
+                <a href="#beranda" class="flex items-center gap-3 group focus:outline-none" aria-label="Prudent Media 003 Beranda">
+                    <div class="flex items-center">
+                        <!-- Stylized Ribbon "P" Mark -->
+                        <svg width="46" height="42" viewBox="0 0 120 110" fill="none" xmlns="http://www.w3.org/2000/svg" class="transition-transform duration-300 group-hover:scale-105">
+                            <defs>
+                                <linearGradient id="cyanGrad" x1="25" y1="15" x2="85" y2="35" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#00B5AD"/>
+                                    <stop offset="100%" stop-color="#0072BC"/>
+                                </linearGradient>
+                                <linearGradient id="limeGrad" x1="75" y1="12" x2="95" y2="75" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#C4D600"/>
+                                    <stop offset="60%" stop-color="#8CC63F"/>
+                                    <stop offset="100%" stop-color="#009444"/>
+                                </linearGradient>
+                                <linearGradient id="orangeGrad" x1="30" y1="70" x2="88" y2="48" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#FBB040"/>
+                                    <stop offset="100%" stop-color="#F15A29"/>
+                                </linearGradient>
+                                <linearGradient id="redTailGrad" x1="8" y1="98" x2="42" y2="70" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#ED1C24"/>
+                                    <stop offset="100%" stop-color="#F7941D"/>
+                                </linearGradient>
+                            </defs>
+                            <!-- Top Cyan Ribbon -->
+                            <path d="M36 14H74C84 14 91 22 90 33C82 28 72 28 62 28H27L36 14Z" fill="url(#cyanGrad)"/>
+                            <!-- Right Curved Lime-Green Loop -->
+                            <path d="M72 14C94 14 108 28 108 46C108 65 93 77 72 77H58C72 71 84 61 84 46C84 31 74 22 64 16L72 14Z" fill="url(#limeGrad)"/>
+                            <!-- Middle Orange-Gold Ribbon -->
+                            <path d="M44 54H72C82 54 89 49 91 43C91 61 78 77 56 77H31L44 54Z" fill="url(#orangeGrad)"/>
+                            <!-- Bottom-Left Red-Orange Tail -->
+                            <path d="M18 77H42L27 98H6L18 77Z" fill="url(#redTailGrad)"/>
+                        </svg>
+                        <div class="ml-2 flex flex-col justify-center">
+                            <div class="flex items-baseline leading-none">
+                                <span class="font-display font-extrabold text-2xl tracking-tight text-pru-navy">Pru</span>
+                                <span class="font-display font-semibold text-2xl tracking-tight text-pru-navy">Media</span>
+                                <span class="ml-1.5 px-2 py-0.5 text-[11px] font-bold bg-pru-navy text-white rounded-md tracking-wider">003</span>
+                            </div>
+                            <span class="text-[10px] font-semibold tracking-[0.26em] text-pru-dark uppercase mt-0.5">PrudentMedia</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center gap-1 lg:gap-2">
+                    <a href="#beranda" class="px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-700 hover:text-pru-navy hover:bg-slate-100 transition">Beranda</a>
+                    <a href="#profil" class="px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-700 hover:text-pru-navy hover:bg-slate-100 transition">Profil & Visi Misi</a>
+                    <a href="#struktur" class="px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-700 hover:text-pru-navy hover:bg-slate-100 transition">Struktur Organisasi</a>
+                    <a href="#sop-budaya" class="px-2 lg:px-3.5 py-2 rounded-xl text-xs lg:text-sm font-semibold text-slate-700 hover:text-pru-navy hover:bg-slate-100 transition">SOP & Budaya</a>
+                    <a href="#proyek" class="px-2 lg:px-3.5 py-2 rounded-xl text-xs lg:text-sm font-semibold text-slate-700 hover:text-pru-navy hover:bg-slate-100 transition">Project</a>
+                    <a href="#kontak" class="px-2 lg:px-3.5 py-2 rounded-xl text-xs lg:text-sm font-semibold text-slate-700 hover:text-pru-navy hover:bg-slate-100 transition">Kontak</a>
+                </nav>
+
+                <!-- Live Status & Mobile Menu Button -->
+                <div class="flex items-center gap-3">
+                    <div id="live-status-badge" class="hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                        <span id="live-status-text">Memuat Jadwal...</span>
+                    </div>
+
+                    <button id="mobile-menu-btn" type="button" class="md:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none" aria-label="Buka Menu">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-5 space-y-1.5 shadow-lg">
+            <a href="#beranda" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100">Beranda</a>
+            <a href="#profil" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100">Profil & Visi Misi</a>
+            <a href="#struktur" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100">Struktur Organisasi (25 Anggota)</a>
+            <a href="#sop-budaya" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100">SOP & 13 Budaya Kantor</a>
+            <a href="#proyek" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100">Project & Dokumentasi</a>
+            <a href="#kontak" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100">Kontak & Lokasi</a>
+            <div class="pt-2 px-4">
+                <div id="mobile-status-badge" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-semibold bg-slate-100 text-slate-700">
+                    <span class="w-2 h-2 rounded-full bg-pru-cyan"></span>
+                    <span id="mobile-status-text">Cek Status Operasional</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. HERO SECTION -->
+        <section id="beranda" class="relative overflow-hidden pt-12 pb-20 lg:pt-20 lg:pb-28">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <!-- Left Hero Content -->
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 shadow-sm">
+                            <span class="px-2 py-0.5 rounded-full text-xs font-bold bg-pru-cyan/15 text-pru-cyan">KG-PCC 003</span>
+                            <span class="text-xs font-semibold text-slate-600">Creative Student Agency • SMK Prudent School</span>
+                        </div>
+
+                        <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-[54px] text-pru-navy leading-[1.12] tracking-tight">
+                            Kreativitas Siswa dengan Standar <span class="text-transparent bg-clip-text bg-gradient-to-r from-pru-cyan via-pru-lime to-pru-orange">Industri Modern.</span>
+                        </h1>
+
+                        <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
+                            Selamat datang di portal resmi <strong class="text-pru-navy">Prudent Media 003 (PruMedia)</strong>. Wadah kolaborasi profesional berbasis siswa di SMK Prudent School yang menyalurkan ide, inovasi, dan kompetensi lintas jurusan dalam menghasilkan karya kreatif bernilai guna.
+                        </p>
+
+                        <!-- CTA Buttons -->
+                        <div class="flex flex-wrap items-center gap-3.5 pt-2">
+                            <a href="#struktur" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-pru-navy hover:bg-pru-dark text-white font-semibold text-sm shadow-lg shadow-pru-navy/20 transition transform hover:-translate-y-0.5">
+                                <i data-lucide="users" class="w-4 h-4 text-pru-lime"></i>
+                                Struktur Organisasi
+                            </a>
+                            <a href="#sop-budaya" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-white hover:bg-slate-50 text-pru-navy border border-slate-200 font-semibold text-sm shadow-sm transition transform hover:-translate-y-0.5">
+                                <i data-lucide="clipboard-check" class="w-4 h-4 text-pru-cyan"></i>
+                                SOP & Budaya Kerja
+                            </a>
+                            <button type="button" onclick="openQuickModal('checklist')" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-2xl bg-pru-lime/15 hover:bg-pru-lime/25 text-pru-navy font-semibold text-sm transition">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600"></i>
+                                Ceklis Harian Staf
+                            </button>
+                        </div>
+
+                        <!-- Quick Metrics -->
+                        <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-200/80 max-w-xl">
+                            <div>
+                                <div class="font-display font-extrabold text-2xl sm:text-3xl text-pru-navy">4</div>
+                                <div class="text-xs sm:text-sm font-medium text-slate-500">Jurusan Terintegrasi</div>
+                            </div>
+                            <div>
+                                <div class="font-display font-extrabold text-2xl sm:text-3xl text-pru-cyan">10</div>
+                                <div class="text-xs sm:text-sm font-medium text-slate-500">Bidang & Divisi</div>
+                            </div>
+                            <div>
+                                <div class="font-display font-extrabold text-2xl sm:text-3xl text-pru-orange">27</div>
+                                <div class="text-xs sm:text-sm font-medium text-slate-500">Pengurus & Staf Aktif</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Hero Interactive Brand Card -->
+                    <div class="lg:col-span-5">
+                        <div class="relative bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-xl shadow-slate-200/60">
+                            <!-- Decorative Corner Accent -->
+                            <div class="absolute -top-3 -right-3 w-20 h-20 rounded-2xl bg-gradient-to-br from-pru-cyan/20 to-pru-lime/20 -z-10 blur-md"></div>
+
+                            <!-- Large Brand Showcase Header -->
+                            <div class="flex flex-col items-center text-center pb-6 border-b border-slate-100">
+                                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100 mb-4">
+                                    <svg width="92" height="84" viewBox="0 0 120 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M36 14H74C84 14 91 22 90 33C82 28 72 28 62 28H27L36 14Z" fill="url(#cyanGrad)"/>
+                                        <path d="M72 14C94 14 108 28 108 46C108 65 93 77 72 77H58C72 71 84 61 84 46C84 31 74 22 64 16L72 14Z" fill="url(#limeGrad)"/>
+                                        <path d="M44 54H72C82 54 89 49 91 43C91 61 78 77 56 77H31L44 54Z" fill="url(#orangeGrad)"/>
+                                        <path d="M18 77H42L27 98H6L18 77Z" fill="url(#redTailGrad)"/>
+                                    </svg>
+                                </div>
+                                <h2 class="font-display font-extrabold text-2xl text-pru-navy">PRUDENT MEDIA 003</h2>
+                                <p class="text-xs font-semibold tracking-[0.22em] text-slate-400 uppercase mt-1">PruMedia • KG-PCC Official</p>
+                            </div>
+
+                            <!-- Live Operational Info Box -->
+                            <div class="mt-6 space-y-3.5">
+                                <div class="flex items-center justify-between p-3.5 rounded-2xl bg-slate-50 border border-slate-100">
+                                    <div class="flex items-center gap-3">
+                                        <div class="w-9 h-9 rounded-xl bg-pru-cyan/15 text-pru-cyan flex items-center justify-center">
+                                            <i data-lucide="clock" class="w-5 h-5"></i>
+                                        </div>
+                                        <div>
+                                            <div class="text-xs font-semibold text-slate-400 uppercase">Jam Kerja Produktif</div>
+                                            <div class="text-sm font-bold text-pru-navy">Senin – Jum'at • 07.30 – 16.00 WIB</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-center justify-between p-3.5 rounded-2xl bg-slate-50 border border-slate-100">
+                                    <div class="flex items-center gap-3">
+                                        <div class="w-9 h-9 rounded-xl bg-pru-orange/15 text-pru-orange flex items-center justify-center">
+                                            <i data-lucide="laptop" class="w-5 h-5"></i>
+                                        </div>
+                                        <div>
+                                            <div class="text-xs font-semibold text-slate-400 uppercase">Sabtu – Minggu</div>
+                                            <div class="text-sm font-bold text-pru-navy">WFH (Work From Home)</div>
+                                        </div>
+                                    </div>
+                                    <span class="px-2.5 py-1 rounded-lg bg-amber-100 text-amber-800 text-xs font-bold">Remote</span>
+                                </div>
+
+                                <div class="flex items-center justify-between p-3.5 rounded-2xl bg-pru-navy text-white">
+                                    <div class="flex items-center gap-3">
+                                        <div class="w-9 h-9 rounded-xl bg-white/10 text-pru-lime flex items-center justify-center">
+                                            <i data-lucide="award" class="w-5 h-5"></i>
+                                        </div>
+                                        <div>
+                                            <div class="text-[11px] text-slate-300">Ketua Prudent Media 003</div>
+                                            <div class="text-sm font-bold">Adhitya Sahid Pratama</div>
+                                        </div>
+                                    </div>
+                                    <span id="wib-clock" class="text-xs font-mono bg-white/10 px-2.5 py-1 rounded-lg text-pru-cyan font-semibold">--:-- WIB</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. PROFIL PERUSAHAAN (TENTANG KAMI, VISI & MISI, 4 JURUSAN) -->
+        <section id="profil" class="py-20 bg-white border-y border-slate-200/80">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Section Header -->
+                <div class="max-w-3xl mx-auto text-center mb-14">
+                    <span class="inline-block px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-pru-cyan/10 text-pru-cyan mb-3">Profil Perusahaan</span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-pru-navy">Mengenal Prudent Media 003</h2>
+                    <p class="text-slate-600 mt-3 text-base">Menjembatani potensi akademik siswa SMK Prudent School dengan standar kerja industri kreatif modern melalui pengalaman kerja nyata.</p>
+                </div>
+
+                <!-- Tentang Kami & Visi Grid -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-12">
+                    <!-- Tentang Kami Card -->
+                    <div class="lg:col-span-7 bg-slate-50 rounded-3xl p-7 sm:p-9 border border-slate-200/80 flex flex-col justify-between">
+                        <div>
+                            <div class="inline-flex items-center gap-2 text-pru-navy font-display font-bold text-xl mb-4">
+                                <span class="w-8 h-8 rounded-xl bg-pru-navy text-white flex items-center justify-center text-sm">A</span>
+                                Tentang Kami (KG-PCC / Prudent Media 003)
+                            </div>
+                            <p class="text-slate-600 leading-relaxed mb-4">
+                                <strong class="text-pru-navy">KG-PCC (Prudent Media 003)</strong> adalah perusahaan kreatif berbasis siswa di lingkungan <strong class="text-pru-navy">SMK Prudent School</strong> yang bergerak di bidang industri kreatif (<em>creative industry</em>). Kami hadir sebagai wadah kolaborasi profesional untuk menyalurkan ide, kreativitas, dan kompetensi siswa dalam menghasilkan karya serta layanan kreatif yang bernilai guna, sekaligus menjadi motor penggerak promosi dan penguatan citra positif sekolah.
+                            </p>
+                            <p class="text-slate-600 leading-relaxed">
+                                Dengan menggabungkan konsep pembelajaran berbasis pengalaman kerja nyata (<em>real-world experience</em>) dan sistem operasional yang tertata, Prudent Media 003 membekali siswa dengan etos kerja profesional, disiplin waktu, dan manajemen proyek modern.
+                            </p>
+                        </div>
+
+                        <div class="mt-6 pt-5 border-t border-slate-200 flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500">
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white border border-slate-200">
+                                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-pru-coral"></i>
+                                Jl. Tugu Karya I No.1A Cipondoh - Kota Tangerang
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Visi Card -->
+                    <div class="lg:col-span-5 bg-gradient-to-br from-pru-navy via-pru-dark to-slate-900 text-white rounded-3xl p-7 sm:p-9 shadow-xl relative overflow-hidden flex flex-col justify-between">
+                        <div class="absolute -right-10 -bottom-10 w-48 h-48 rounded-full bg-pru-cyan/20 blur-2xl"></div>
+                        <div class="absolute -left-10 -top-10 w-40 h-40 rounded-full bg-pru-lime/15 blur-2xl"></div>
+
+                        <div class="relative z-10">
+                            <div class="inline-flex items-center gap-2 font-display font-bold text-xl mb-5">
+                                <span class="w-8 h-8 rounded-xl bg-pru-cyan text-white flex items-center justify-center text-sm">B</span>
+                                Visi Perusahaan
+                            </div>
+                            <blockquote class="font-display font-bold text-xl sm:text-2xl leading-snug text-white">
+                                “Menjadi lembaga kreatif siswa yang <span class="text-pru-lime">profesional</span>, <span class="text-pru-cyan">inovatif</span>, dan <span class="text-pru-orange">kolaboratif</span> dalam mengembangkan potensi siswa serta mendukung promosi dan citra SMK Prudent School.”
+                            </blockquote>
+                        </div>
+
+                        <div class="relative z-10 mt-8 pt-5 border-t border-white/15 flex items-center justify-between text-xs text-slate-300">
+                            <span>Prudent Media 003</span>
+                            <span class="px-3 py-1 rounded-full bg-white/10 font-semibold text-white">Real-World Experience</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Misi Perusahaan (3 Cards) -->
+                <div class="mb-14">
+                    <div class="flex items-center gap-2.5 mb-6">
+                        <span class="w-8 h-8 rounded-xl bg-pru-lime text-pru-navy font-display font-extrabold flex items-center justify-center text-sm">C</span>
+                        <h3 class="font-display font-bold text-2xl text-pru-navy">Misi Kami</h3>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="card-hover bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
+                            <div class="w-12 h-12 rounded-2xl bg-pru-cyan/15 text-pru-cyan flex items-center justify-center font-display font-extrabold text-lg mb-4">01</div>
+                            <h4 class="font-display font-bold text-lg text-pru-navy mb-2">Pengembangan Kompetensi</h4>
+                            <p class="text-sm text-slate-600 leading-relaxed">Mengembangkan potensi, kompetensi, dan kreativitas siswa melalui pengalaman kerja nyata di lingkungan profesional.</p>
+                        </div>
+
+                        <div class="card-hover bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
+                            <div class="w-12 h-12 rounded-2xl bg-pru-lime/20 text-emerald-700 flex items-center justify-center font-display font-extrabold text-lg mb-4">02</div>
+                            <h4 class="font-display font-bold text-lg text-pru-navy mb-2">Layanan Kreatif & Promosi</h4>
+                            <p class="text-sm text-slate-600 leading-relaxed">Menyediakan layanan kreatif dan inovatif untuk memenuhi kebutuhan promosi serta penguatan citra positif sekolah.</p>
+                        </div>
+
+                        <div class="card-hover bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
+                            <div class="w-12 h-12 rounded-2xl bg-pru-orange/15 text-pru-orange flex items-center justify-center font-display font-extrabold text-lg mb-4">03</div>
+                            <h4 class="font-display font-bold text-lg text-pru-navy mb-2">Sinergi Lintas Jurusan</h4>
+                            <p class="text-sm text-slate-600 leading-relaxed">Mengintegrasikan kemampuan empat jurusan (TKJ, DKV, AKL, dan MPLB) dalam satu sistem kerja yang terstruktur.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sinergi 4 Jurusan SMK Prudent School -->
+                <div class="bg-slate-50 rounded-3xl p-6 sm:p-8 border border-slate-200/90">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+                        <div>
+                            <h3 class="font-display font-bold text-xl text-pru-navy">Integrasi 4 Kompetensi Keahlian</h3>
+                            <p class="text-sm text-slate-500">Klik masing-masing jurusan untuk melihat peran strategisnya dalam ekosistem Prudent Media 003.</p>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4" id="jurusan-grid">
+                        <!-- Rendered via JS for interactivity -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. STRUKTUR ORGANISASI INTERAKTIF (KG_PCC03 / PRUDENT MEDIA 003) -->
+        <section id="struktur" class="py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Header -->
+                <div class="max-w-3xl mx-auto text-center mb-10">
+                    <span class="inline-block px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-pru-navy/10 text-pru-navy mb-3">Struktur KG_PCC03</span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-pru-navy">Tim & Struktur Organisasi</h2>
+                    <p class="text-slate-600 mt-3 text-base">Klik pada nama anggota manapun untuk melihat <strong>Name Tag ID Card (Depan & Belakang), QR Code SCAN ME!, dan Biodata Lengkap</strong>.</p>
+                </div>
+
+                <!-- Top Leadership Spotlight Card (Ketua) -->
+                <div class="max-w-xl mx-auto mb-10">
+                    <div onclick="openMemberModal('adhitya')" class="cursor-pointer card-hover bg-gradient-to-r from-pru-navy to-pru-dark text-white rounded-3xl p-6 shadow-xl border border-slate-700/50 relative overflow-hidden group">
+                        <div class="absolute right-0 top-0 h-full w-2 pru-gradient-bar"></div>
+                        <div class="flex items-center gap-4 sm:gap-5">
+                            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-pru-cyan to-pru-lime flex items-center justify-center text-pru-navy font-display font-extrabold text-xl shrink-0 shadow-inner">
+                                AS
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <span class="inline-block px-2.5 py-0.5 rounded-md bg-pru-lime/20 text-pru-lime text-xs font-bold uppercase tracking-wider mb-1">Ketua Prudent Media 003</span>
+                                <h3 class="font-display font-extrabold text-xl sm:text-2xl truncate group-hover:text-pru-cyan transition">Adhitya Sahid Pratama</h3>
+                                <p class="text-xs sm:text-sm text-slate-300 mt-0.5">NIS: 1244335 • XII TKJ • Klik untuk Name Tag & QR</p>
+                            </div>
+                            <div class="hidden sm:flex w-10 h-10 rounded-xl bg-white/10 group-hover:bg-pru-cyan items-center justify-center text-white transition">
+                                <i data-lucide="qr-code" class="w-5 h-5"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Filter & Search Controls -->
+                <div class="bg-white rounded-3xl p-4 sm:p-5 border border-slate-200 shadow-sm mb-8">
+                    <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                        <!-- Division Filter Pills -->
+                        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 lg:pb-0" id="division-filters">
+                            <button data-filter="all" class="filter-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-pru-navy text-white whitespace-nowrap transition">Semua Divisi (27)</button>
+                            <button data-filter="inti" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 whitespace-nowrap transition">Pimpinan & Inti</button>
+                            <button data-filter="keuangan-hrd" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 whitespace-nowrap transition">Keuangan & HRD</button>
+                            <button data-filter="creative-marketing" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 whitespace-nowrap transition">Creative & Marketing</button>
+                            <button data-filter="humas-it" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 whitespace-nowrap transition">Humas & IT</button>
+                            <button data-filter="pelayanan" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 whitespace-nowrap transition">Resepsionis & Pramusaji</button>
+                        </div>
+
+                        <!-- Search Input -->
+                        <div class="relative w-full lg:w-72 shrink-0">
+                            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                            <input type="text" id="member-search" placeholder="Cari nama, NIS, atau jabatan..." class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-pru-cyan focus:bg-white transition">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Organization Cards Grid -->
+                <div id="org-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Rendered dynamically via JS -->
+                </div>
+
+                <!-- Empty Search State -->
+                <div id="org-empty" class="hidden text-center py-14 bg-white rounded-3xl border border-slate-200">
+                    <div class="w-12 h-12 rounded-2xl bg-slate-100 text-slate-400 flex items-center justify-center mx-auto mb-3">
+                        <i data-lucide="user-x" class="w-6 h-6"></i>
+                    </div>
+                    <h4 class="font-display font-bold text-lg text-pru-navy">Anggota Tidak Ditemukan</h4>
+                    <p class="text-sm text-slate-500 mt-1">Coba gunakan kata kunci nama, NIS, kelas, atau pilih filter divisi lainnya.</p>
+                    <button type="button" onclick="resetOrgFilter()" class="mt-4 px-4 py-2 rounded-xl bg-pru-navy text-white text-xs font-semibold hover:bg-pru-dark transition">Reset Pencarian</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. SOP PERUSAHAAN & 13 BUDAYA KANTOR -->
+        <section id="sop-budaya" class="py-20 bg-white border-y border-slate-200/80">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Header -->
+                <div class="max-w-3xl mx-auto text-center mb-10">
+                    <span class="inline-block px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-pru-orange/15 text-pru-orange mb-3">Tata Kelola & Etos Kerja</span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-pru-navy">Standar Operasional & Budaya Kantor</h2>
+                    <p class="text-slate-600 mt-3 text-base">Pedoman disiplin kerja, penampilan, tanggung jawab, serta 13 nilai budaya organisasi Prudent Media 003.</p>
+                </div>
+
+                <!-- Interactive Switcher Tabs -->
+                <div class="flex justify-center mb-10">
+                    <div class="inline-flex p-1.5 rounded-2xl bg-slate-100 border border-slate-200">
+                        <button type="button" id="tab-btn-sop" onclick="switchPolicyTab('sop')" class="px-5 sm:px-7 py-2.5 rounded-xl text-sm font-bold bg-pru-navy text-white shadow-sm transition">
+                            Standar Operasional (SOP)
+                        </button>
+                        <button type="button" id="tab-btn-budaya" onclick="switchPolicyTab('budaya')" class="px-5 sm:px-7 py-2.5 rounded-xl text-sm font-bold text-slate-600 hover:text-pru-navy transition">
+                            13 Budaya Kantor & 5S
+                        </button>
+                    </div>
+                </div>
+
+                <!-- TAB 1: SOP PERUSAHAAN -->
+                <div id="panel-sop" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- 1. Waktu Kerja -->
+                    <div class="card-hover bg-slate-50 rounded-3xl p-7 border border-slate-200/90">
+                        <div class="flex items-center gap-3.5 mb-5">
+                            <div class="w-12 h-12 rounded-2xl bg-pru-cyan text-white flex items-center justify-center shadow-md shadow-pru-cyan/20">
+                                <i data-lucide="calendar-clock" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold text-pru-cyan uppercase tracking-wider">SOP 01</span>
+                                <h3 class="font-display font-bold text-xl text-pru-navy">Waktu Kerja</h3>
+                            </div>
+                        </div>
+                        <ul class="space-y-3 text-sm text-slate-700">
+                            <li class="flex items-center justify-between p-3 rounded-2xl bg-white border border-slate-200/70">
+                                <span class="font-medium text-slate-500">Hari Kerja Produktif</span>
+                                <span class="font-bold text-pru-navy">Senin s.d. Jum'at</span>
+                            </li>
+                            <li class="flex items-center justify-between p-3 rounded-2xl bg-white border border-slate-200/70">
+                                <span class="font-medium text-slate-500">Sabtu s.d. Minggu</span>
+                                <span class="px-2.5 py-0.5 rounded-lg bg-amber-100 text-amber-800 font-bold text-xs">WFH (Work From Home)</span>
+                            </li>
+                            <li class="flex items-center justify-between p-3 rounded-2xl bg-white border border-slate-200/70">
+                                <span class="font-medium text-slate-500">Jam Kerja Kantor</span>
+                                <span class="font-bold text-pru-navy">07.30 – 16.00 WIB</span>
+                            </li>
+                            <li class="flex items-center justify-between p-3 rounded-2xl bg-white border border-slate-200/70">
+                                <span class="font-medium text-slate-500">Jam Istirahat</span>
+                                <span class="font-bold text-pru-cyan">12.00 – 13.00 WIB</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- 2. Penampilan -->
+                    <div class="card-hover bg-slate-50 rounded-3xl p-7 border border-slate-200/90">
+                        <div class="flex items-center gap-3.5 mb-5">
+                            <div class="w-12 h-12 rounded-2xl bg-pru-lime text-pru-navy flex items-center justify-center shadow-md shadow-pru-lime/25">
+                                <i data-lucide="badge-check" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold text-emerald-700 uppercase tracking-wider">SOP 02</span>
+                                <h3 class="font-display font-bold text-xl text-pru-navy">Standar Penampilan</h3>
+                            </div>
+                        </div>
+                        <div class="space-y-3.5 text-sm text-slate-700">
+                            <div class="p-4 rounded-2xl bg-white border border-slate-200/70 flex items-start gap-3">
+                                <i data-lucide="shirt" class="w-5 h-5 text-pru-cyan shrink-0 mt-0.5"></i>
+                                <div>
+                                    <div class="font-bold text-pru-navy">Seragam & Instruksi Pakaian</div>
+                                    <p class="text-slate-600 text-xs mt-1 leading-relaxed">Berpakaian sesuai instruksi dan jadwal seragam yang telah ditetapkan oleh manajemen Prudent Media 003.</p>
+                                </div>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-white border border-slate-200/70 flex items-start gap-3">
+                                <i data-lucide="id-card" class="w-5 h-5 text-pru-orange shrink-0 mt-0.5"></i>
+                                <div>
+                                    <div class="font-bold text-pru-navy">Wajib Menggunakan Name Tag</div>
+                                    <p class="text-slate-600 text-xs mt-1 leading-relaxed">Seluruh pengurus dan staf wajib mengenakan kartu identitas (Name Tag) resmi selama jam operasional berlangsung.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 3. Tata Tertib -->
+                    <div class="card-hover bg-slate-50 rounded-3xl p-7 border border-slate-200/90">
+                        <div class="flex items-center gap-3.5 mb-5">
+                            <div class="w-12 h-12 rounded-2xl bg-pru-orange text-white flex items-center justify-center shadow-md shadow-pru-orange/20">
+                                <i data-lucide="clipboard-list" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold text-pru-orange uppercase tracking-wider">SOP 03</span>
+                                <h3 class="font-display font-bold text-xl text-pru-navy">Tata Tertib Kantor</h3>
+                            </div>
+                        </div>
+                        <div class="space-y-3.5 text-sm text-slate-700">
+                            <div class="p-4 rounded-2xl bg-white border border-slate-200/70 flex items-start gap-3">
+                                <i data-lucide="fingerprint" class="w-5 h-5 text-pru-navy shrink-0 mt-0.5"></i>
+                                <div>
+                                    <div class="font-bold text-pru-navy">Pengisian Absensi Kehadiran</div>
+                                    <p class="text-slate-600 text-xs mt-1 leading-relaxed">Setelah tiba di kantor, seluruh Staf dan Direktur (Ketua/Kepala Divisi) diharuskan mengisi jam datang absensi.</p>
+                                </div>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-white border border-slate-200/70 flex items-start gap-3">
+                                <i data-lucide="sparkles" class="w-5 h-5 text-pru-lime shrink-0 mt-0.5"></i>
+                                <div>
+                                    <div class="font-bold text-pru-navy">Kerapihan & Kebersihan Diri</div>
+                                    <p class="text-slate-600 text-xs mt-1 leading-relaxed">Senantiasa berpenampilan rapih, bersih, dan menarik sebagai cerminan profesionalisme agensi kreatif.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 4. Tanggung Jawab -->
+                    <div class="card-hover bg-slate-50 rounded-3xl p-7 border border-slate-200/90">
+                        <div class="flex items-center gap-3.5 mb-5">
+                            <div class="w-12 h-12 rounded-2xl bg-pru-navy text-white flex items-center justify-center shadow-md shadow-pru-navy/20">
+                                <i data-lucide="shield-check" class="w-6 h-6 text-pru-lime"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold text-pru-navy uppercase tracking-wider">SOP 04</span>
+                                <h3 class="font-display font-bold text-xl text-pru-navy">Tanggung Jawab Anggota</h3>
+                            </div>
+                        </div>
+                        <div class="space-y-3.5 text-sm text-slate-700">
+                            <div class="p-4 rounded-2xl bg-white border border-slate-200/70 flex items-start gap-3">
+                                <i data-lucide="monitor-smartphone" class="w-5 h-5 text-pru-cyan shrink-0 mt-0.5"></i>
+                                <div>
+                                    <div class="font-bold text-pru-navy">Inventaris & Fasilitas Kerja</div>
+                                    <p class="text-slate-600 text-xs mt-1 leading-relaxed">Bertanggung jawab penuh atas keamanan, kebersihan, dan kelayakan fasilitas maupun peralatan yang digunakan.</p>
+                                </div>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-white border border-slate-200/70 flex items-start gap-3">
+                                <i data-lucide="check-square" class="w-5 h-5 text-pru-coral shrink-0 mt-0.5"></i>
+                                <div>
+                                    <div class="font-bold text-pru-navy">Penyelesaian Tugas Proyek</div>
+                                    <p class="text-slate-600 text-xs mt-1 leading-relaxed">Bertanggung jawab menyelesaikan setiap tugas yang diberikan dengan kualitas terbaik dan tepat waktu.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 2: 13 BUDAYA KANTOR -->
+                <div id="panel-budaya" class="hidden">
+                    <div class="bg-gradient-to-r from-pru-navy to-pru-dark rounded-3xl p-6 sm:p-8 text-white mb-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+                        <div>
+                            <span class="px-3 py-1 rounded-full bg-pru-lime/20 text-pru-lime text-xs font-bold uppercase tracking-wider">Prinsip Utama 5S</span>
+                            <h3 class="font-display font-extrabold text-2xl sm:text-3xl mt-2">Salam • Sapa • Senyum • Sopan • Santun</h3>
+                            <p class="text-slate-300 text-sm mt-1">Fondasi interaksi seluruh anggota Prudent Media 003 dalam melayani warga sekolah dan mitra.</p>
+                        </div>
+                        <button type="button" onclick="openQuickModal('checklist')" class="px-5 py-3 rounded-2xl bg-pru-cyan hover:bg-pru-lime hover:text-pru-navy text-white font-bold text-sm transition shrink-0">
+                            Buka Ceklis Harian Staf
+                        </button>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4" id="budaya-grid">
+                        <!-- Rendered via JS -->
+                    </div>
+                </div>
+
+                <!-- Official Sign-Off Banner -->
+                <div class="mt-10 p-5 sm:p-6 rounded-3xl bg-slate-50 border border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+                    <div class="flex items-center gap-3.5">
+                        <div class="w-11 h-11 rounded-2xl bg-pru-navy text-white flex items-center justify-center font-display font-extrabold text-sm">003</div>
+                        <div>
+                            <div class="text-xs text-slate-500">Disahkan secara resmi oleh:</div>
+                            <div class="font-display font-bold text-base text-pru-navy">Adhitya Sahid Pratama — Ketua Prudent Media 003</div>
+                        </div>
+                    </div>
+                    <button type="button" onclick="openQuickModal('checklist')" class="text-xs font-bold text-pru-cyan hover:text-pru-navy underline underline-offset-4">
+                        Simulasi Absensi & Kesiapan Kerja →
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. PROJECT & DOKUMENTASI ORGANISASI -->
+        <section id="proyek" class="py-20 bg-white border-y border-slate-200/80">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl mx-auto text-center mb-12">
+                    <span class="inline-block px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-pru-cyan/10 text-pru-cyan mb-3">Portofolio & Dokumentasi</span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-pru-navy">Project Prudent Media 003</h2>
+                    <p class="text-slate-600 mt-3 text-base leading-relaxed">Jelajahi dokumentasi project berdasarkan kelompok kompetensi. Pilih kategori untuk membuka folder Google Drive yang berisi arsip project terkait.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+                    <!-- AE & T -->
+                    <a href="https://drive.google.com/drive/folders/1smj_AA9bZF_S1rfDxKPABpOb4gimnm7a?usp=drive_link" target="_blank" rel="noopener noreferrer" aria-label="Buka folder Google Drive project AE dan T" class="group card-hover relative overflow-hidden rounded-3xl bg-slate-50 border border-slate-200 p-6 sm:p-7 flex flex-col min-h-[260px] focus:outline-none focus:ring-2 focus:ring-pru-cyan focus:ring-offset-2">
+                        <div class="absolute inset-x-0 top-0 h-1.5 bg-pru-cyan"></div>
+                        <div class="flex items-start justify-between gap-4">
+                            <div class="w-14 h-14 rounded-2xl bg-pru-cyan/15 text-pru-cyan flex items-center justify-center">
+                                <i data-lucide="folder-kanban" class="w-7 h-7"></i>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-pru-cyan/10 text-pru-cyan text-[11px] font-bold tracking-wide">KATEGORI 01</span>
+                        </div>
+                        <div class="mt-6 flex-1">
+                            <h3 class="font-display font-extrabold text-xl text-pru-navy group-hover:text-pru-cyan transition">AE &amp; T</h3>
+                            <p class="text-sm text-slate-600 mt-2 leading-relaxed">Buka folder dokumentasi project untuk kelompok AE &amp; T.</p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-200 flex items-center justify-between">
+                            <span class="text-sm font-bold text-pru-navy">Buka Folder Drive</span>
+                            <i data-lucide="external-link" class="w-4 h-4 text-pru-cyan group-hover:translate-x-1 transition-transform"></i>
+                        </div>
+                    </a>
+
+                    <!-- JE 1 & JE 2 -->
+                    <a href="https://drive.google.com/drive/folders/1RfjHsW0uv_VL6djLu7zymHjpp6jdlaSh?usp=drive_link" target="_blank" rel="noopener noreferrer" aria-label="Buka folder Google Drive project JE 1 dan JE 2" class="group card-hover relative overflow-hidden rounded-3xl bg-slate-50 border border-slate-200 p-6 sm:p-7 flex flex-col min-h-[260px] focus:outline-none focus:ring-2 focus:ring-pru-lime focus:ring-offset-2">
+                        <div class="absolute inset-x-0 top-0 h-1.5 bg-pru-lime"></div>
+                        <div class="flex items-start justify-between gap-4">
+                            <div class="w-14 h-14 rounded-2xl bg-pru-lime/20 text-emerald-700 flex items-center justify-center">
+                                <i data-lucide="folder-kanban" class="w-7 h-7"></i>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-pru-lime/20 text-emerald-800 text-[11px] font-bold tracking-wide">KATEGORI 02</span>
+                        </div>
+                        <div class="mt-6 flex-1">
+                            <h3 class="font-display font-extrabold text-xl text-pru-navy group-hover:text-emerald-700 transition">JE 1 &amp; JE 2</h3>
+                            <p class="text-sm text-slate-600 mt-2 leading-relaxed">Buka folder dokumentasi project untuk kelompok JE 1 &amp; JE 2.</p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-200 flex items-center justify-between">
+                            <span class="text-sm font-bold text-pru-navy">Buka Folder Drive</span>
+                            <i data-lucide="external-link" class="w-4 h-4 text-emerald-700 group-hover:translate-x-1 transition-transform"></i>
+                        </div>
+                    </a>
+
+                    <!-- SE -->
+                    <a href="https://drive.google.com/drive/folders/1VWQ1j3m482tUuHnVexftR5TBL6jCSr_Y?usp=drive_link" target="_blank" rel="noopener noreferrer" aria-label="Buka folder Google Drive project SE" class="group card-hover relative overflow-hidden rounded-3xl bg-slate-50 border border-slate-200 p-6 sm:p-7 flex flex-col min-h-[260px] focus:outline-none focus:ring-2 focus:ring-pru-orange focus:ring-offset-2">
+                        <div class="absolute inset-x-0 top-0 h-1.5 bg-pru-orange"></div>
+                        <div class="flex items-start justify-between gap-4">
+                            <div class="w-14 h-14 rounded-2xl bg-pru-orange/15 text-pru-orange flex items-center justify-center">
+                                <i data-lucide="folder-kanban" class="w-7 h-7"></i>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-pru-orange/15 text-amber-800 text-[11px] font-bold tracking-wide">KATEGORI 03</span>
+                        </div>
+                        <div class="mt-6 flex-1">
+                            <h3 class="font-display font-extrabold text-xl text-pru-navy group-hover:text-pru-orange transition">SE</h3>
+                            <p class="text-sm text-slate-600 mt-2 leading-relaxed">Buka folder dokumentasi project untuk kelompok SE.</p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-200 flex items-center justify-between">
+                            <span class="text-sm font-bold text-pru-navy">Buka Folder Drive</span>
+                            <i data-lucide="external-link" class="w-4 h-4 text-pru-orange group-hover:translate-x-1 transition-transform"></i>
+                        </div>
+                    </a>
+                </div>
+
+                <p class="text-center text-xs text-slate-500 mt-8">Folder akan terbuka di tab baru. Akses dokumentasi mengikuti pengaturan berbagi Google Drive masing-masing folder.</p>
+            </div>
+        </section>
+
+        <!-- 6. KONTAK & INFORMASI KANTOR -->
+        <section id="kontak" class="py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="bg-pru-navy rounded-[32px] p-8 sm:p-12 text-white relative overflow-hidden shadow-2xl">
+                    <!-- Background Glows -->
+                    <div class="absolute top-0 right-0 w-80 h-80 rounded-full bg-pru-cyan/15 blur-3xl"></div>
+                    <div class="absolute bottom-0 left-0 w-72 h-72 rounded-full bg-pru-orange/15 blur-3xl"></div>
+
+                    <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                        <div class="lg:col-span-7 space-y-5">
+                            <span class="inline-block px-3.5 py-1 rounded-full bg-white/10 text-pru-lime text-xs font-bold uppercase tracking-wider">Hubungi Kami</span>
+                            <h2 class="font-display font-extrabold text-3xl sm:text-4xl leading-tight">Siap Berkolaborasi Bersama Prudent Media 003?</h2>
+                            <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-xl">
+                                Kami terbuka untuk kebutuhan desain grafis, dokumentasi kegiatan sekolah, publikasi media sosial, maupun kolaborasi proyek kreatif siswa di SMK Prudent School.
+                            </p>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                                <!-- Phone / WhatsApp -->
+                                <div class="p-4 rounded-2xl bg-white/10 backdrop-blur-xs border border-white/15 flex items-center justify-between gap-3">
+                                    <div class="flex items-center gap-3 min-w-0">
+                                        <div class="w-10 h-10 rounded-xl bg-pru-lime/20 text-pru-lime flex items-center justify-center shrink-0">
+                                            <i data-lucide="phone" class="w-5 h-5"></i>
+                                        </div>
+                                        <div class="min-w-0">
+                                            <div class="text-[11px] text-slate-300">Telepon / WhatsApp</div>
+                                            <div class="text-sm font-bold truncate">(+62) 877-7125-0030</div>
+                                        </div>
+                                    </div>
+                                    <button type="button" onclick="copyText('+6287771250030', 'Nomor Telepon')" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white transition" title="Salin Nomor">
+                                        <i data-lucide="copy" class="w-4 h-4"></i>
+                                    </button>
+                                </div>
+
+                                <!-- Email -->
+                                <div class="p-4 rounded-2xl bg-white/10 backdrop-blur-xs border border-white/15 flex items-center justify-between gap-3">
+                                    <div class="flex items-center gap-3 min-w-0">
+                                        <div class="w-10 h-10 rounded-xl bg-pru-cyan/20 text-pru-cyan flex items-center justify-center shrink-0">
+                                            <i data-lucide="mail" class="w-5 h-5"></i>
+                                        </div>
+                                        <div class="min-w-0">
+                                            <div class="text-[11px] text-slate-300">Email Resmi</div>
+                                            <div class="text-sm font-bold truncate">kg.pcc.003@gmail.com</div>
+                                        </div>
+                                    </div>
+                                    <button type="button" onclick="copyText('kg.pcc.003@gmail.com', 'Alamat Email')" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white transition" title="Salin Email">
+                                        <i data-lucide="copy" class="w-4 h-4"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Address -->
+                            <div class="p-4 rounded-2xl bg-white/10 backdrop-blur-xs border border-white/15 flex items-start gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-pru-orange/20 text-pru-orange flex items-center justify-center shrink-0 mt-0.5">
+                                    <i data-lucide="map-pin" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <div class="text-[11px] text-slate-300">Alamat Kantor Operasional</div>
+                                    <div class="text-sm font-bold mt-0.5">Jl. Tugu Karya I No.1A Cipondoh - Kota Tangerang (SMK Prudent School)</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Quick Action Card -->
+                        <div class="lg:col-span-5 bg-white text-slate-800 rounded-3xl p-6 sm:p-8 shadow-xl">
+                            <h3 class="font-display font-extrabold text-xl text-pru-navy mb-2">Kirim Pesan / Permintaan Proyek</h3>
+                            <p class="text-xs text-slate-500 mb-5">Ajukan kebutuhan desain, liputan, atau kerja sama langsung kepada tim Prudent Media 003.</p>
+
+                            <div class="space-y-3">
+                                <a href="https://wa.me/6287771250030?text=Halo%20Prudent%20Media%20003%2C%20saya%20ingin%20bertanya%20mengenai%20layanan%20kreatif." target="_blank" rel="noopener noreferrer" class="w-full py-3.5 px-5 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm flex items-center justify-center gap-2 shadow-md transition">
+                                    <i data-lucide="message-circle" class="w-4 h-4"></i>
+                                    Chat via WhatsApp Resmi
+                                </a>
+
+                                <button type="button" onclick="openQuickModal('inquiry')" class="w-full py-3.5 px-5 rounded-2xl bg-pru-navy hover:bg-pru-dark text-white font-bold text-sm flex items-center justify-center gap-2 transition">
+                                    <i data-lucide="send" class="w-4 h-4 text-pru-cyan"></i>
+                                    Formulir Brief Proyek Cepat
+                                </button>
+                            </div>
+
+                            <div class="mt-5 pt-4 border-t border-slate-100 text-center text-[11px] text-slate-400">
+                                Jam Layanan Kantor: Senin – Jum'at (07.30 – 16.00 WIB)
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-white border-t border-slate-200 py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-2.5">
+                <span class="w-3 h-3 rounded-full pru-gradient-bar"></span>
+                <span class="font-display font-extrabold text-pru-navy text-sm">PRUDENT MEDIA 003</span>
+                <span class="text-xs text-slate-400">| KG-PCC SMK Prudent School</span>
+            </div>
+            <p class="text-xs text-slate-500 text-center sm:text-right">
+                © 2026 Prudent Media 003 (PruMedia). Integrasi Kompetensi TKJ • DKV • AKL • MPLB.
+            </p>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE MODAL SYSTEM (Member Detail + NameTag + QR / Staff Checklist / Project Inquiry) -->
+    <div id="app-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-5 bg-slate-900/70 backdrop-blur-sm">
+        <div id="modal-box" class="bg-white rounded-3xl max-w-3xl w-full p-5 sm:p-7 shadow-2xl border border-slate-200 relative transform transition-all max-h-[92vh] overflow-y-auto">
+            <button type="button" onclick="closeModal()" class="absolute top-4 right-4 sm:top-5 sm:right-5 z-20 w-9 h-9 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center transition" aria-label="Tutup Modal">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+            <div id="modal-content"></div>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-2xl bg-pru-navy text-white text-sm font-semibold shadow-xl border border-white/10">
+        <i data-lucide="check-circle" class="w-4 h-4 text-pru-lime"></i>
+        <span id="toast-message">Berhasil disalin!</span>
+    </div>
+
+    <script>
+        // ==========================================
+        // 0. SELF-CONTAINED ZERO-DEPENDENCY QR GENERATOR (ISO/IEC 18004)
+        // ==========================================
+        // Pure JS QR Code Matrix Generator (Byte mode, Version 1-10 auto-sizing, ECC Level M)
+        // Guarantees 100% crisp scannable QR codes offline/online with zero external API errors.
+        const PureQR = (function() {
+            const EXP = new Uint8Array(512);
+            const LOG = new Uint8Array(256);
+            let x = 1;
+            for (let i = 0; i < 255; i++) {
+                EXP[i] = x;
+                LOG[x] = i;
+                x = (x << 1) ^ (x & 128 ? 0x11d : 0);
+            }
+            for (let i = 255; i < 512; i++) EXP[i] = EXP[i - 255];
+
+            function gfMul(a, b) {
+                return a === 0 || b === 0 ? 0 : EXP[LOG[a] + LOG[b]];
+            }
+
+            function rsGenerator(degree) {
+                let poly = new Uint8Array([1]);
+                for (let i = 0; i < degree; i++) {
+                    const next = new Uint8Array(poly.length + 1);
+                    const factor = EXP[i];
+                    for (let j = 0; j < poly.length; j++) {
+                        next[j] ^= poly[j];
+                        next[j + 1] ^= gfMul(poly[j], factor);
+                    }
+                    poly = next;
+                }
+                return poly;
+            }
+
+            function rsCompute(data, ecLen) {
+                const gen = rsGenerator(ecLen);
+                const rem = new Uint8Array(ecLen);
+                for (let i = 0; i < data.length; i++) {
+                    const factor = data[i] ^ rem[0];
+                    rem.copyWithin(0, 1);
+                    rem[ecLen - 1] = 0;
+                    for (let j = 0; j < ecLen; j++) {
+                        rem[j] ^= gfMul(gen[j + 1], factor);
+                    }
+                }
+                return rem;
+            }
+
+            // Version specs for ECC Level M: [totalDataBytes, ecBytesPerBlock, numBlocks1, dataBytes1, numBlocks2, dataBytes2, alignCenters]
+            const VERSIONS = {
+                1:  [16,  10, 1, 16, 0, 0, []],
+                2:  [28,  16, 1, 28, 0, 0, [6, 18]],
+                3:  [44,  26, 1, 44, 0, 0, [6, 22]],
+                4:  [64,  18, 2, 32, 0, 0, [6, 26]],
+                5:  [86,  24, 2, 43, 0, 0, [6, 30]],
+                6:  [108, 16, 4, 27, 0, 0, [6, 34]],
+                7:  [124, 18, 4, 31, 0, 0, [6, 22, 38]],
+                8:  [154, 22, 2, 38, 2, 39, [6, 24, 42]],
+                9:  [182, 22, 3, 36, 2, 37, [6, 26, 46]],
+                10: [216, 26, 4, 43, 1, 44, [6, 28, 50]]
+            };
+
+            function encodeBytes(text) {
+                const utf8 = new TextEncoder().encode(text);
+                let ver = 1;
+                for (let v = 1; v <= 10; v++) {
+                    const cap = VERSIONS[v][0] - (v <= 9 ? 2 : 3);
+                    if (utf8.length <= cap) {
+                        ver = v;
+                        break;
+                    }
+                }
+                const spec = VERSIONS[ver];
+                const totalData = spec[0];
+                const bits = [];
+                const pushBits = (val, len) => {
+                    for (let i = len - 1; i >= 0; i--) bits.push((val >>> i) & 1);
+                };
+
+                pushBits(0b0100, 4); // Byte mode
+                pushBits(utf8.length, ver <= 9 ? 8 : 16);
+                for (const b of utf8) pushBits(b, 8);
+                pushBits(0, Math.min(4, totalData * 8 - bits.length));
+                while (bits.length % 8 !== 0) bits.push(0);
+
+                const dataBytes = new Uint8Array(totalData);
+                for (let i = 0; i < bits.length / 8; i++) {
+                    let byte = 0;
+                    for (let b = 0; b < 8; b++) byte = (byte << 1) | bits[i * 8 + b];
+                    dataBytes[i] = byte;
+                }
+                const pads = [0xec, 0x11];
+                for (let i = bits.length / 8, p = 0; i < totalData; i++, p ^= 1) {
+                    dataBytes[i] = pads[p];
+                }
+
+                // Split into blocks & compute Reed-Solomon ECC
+                const ecLen = spec[1];
+                const blocks = [];
+                const eccs = [];
+                let offset = 0;
+                for (let b = 0; b < spec[2]; b++) {
+                    const slice = dataBytes.slice(offset, offset + spec[3]);
+                    blocks.push(slice);
+                    eccs.push(rsCompute(slice, ecLen));
+                    offset += spec[3];
+                }
+                for (let b = 0; b < spec[4]; b++) {
+                    const slice = dataBytes.slice(offset, offset + spec[5]);
+                    blocks.push(slice);
+                    eccs.push(rsCompute(slice, ecLen));
+                    offset += spec[5];
+                }
+
+                const codewordBits = [];
+                const maxBlockLen = Math.max(spec[3], spec[5]);
+                for (let i = 0; i < maxBlockLen; i++) {
+                    for (const blk of blocks) {
+                        if (i < blk.length) {
+                            for (let bit = 7; bit >= 0; bit--) codewordBits.push((blk[i] >>> bit) & 1);
+                        }
+                    }
+                }
+                for (let i = 0; i < ecLen; i++) {
+                    for (const ec of eccs) {
+                        for (let bit = 7; bit >= 0; bit--) codewordBits.push((ec[i] >>> bit) & 1);
+                    }
+                }
+
+                // Build Matrix
+                const size = ver * 4 + 17;
+                const grid = Array.from({ length: size }, () => new Int8Array(size)); // 0=empty, 1=dark, -1=light
+                const reserved = Array.from({ length: size }, () => new Uint8Array(size));
+
+                const setFunc = (r, c, dark) => {
+                    if (r >= 0 && r < size && c >= 0 && c < size) {
+                        grid[r][c] = dark ? 1 : -1;
+                        reserved[r][c] = 1;
+                    }
+                };
+
+                // Finder patterns + separators
+                const placeFinder = (r, c) => {
+                    for (let dr = -1; dr <= 7; dr++) {
+                        for (let dc = -1; dc <= 7; dc++) {
+                            const inOuter = dr >= 0 && dr <= 6 && dc >= 0 && dc <= 6;
+                            const inInner = dr >= 2 && dr <= 4 && dc >= 2 && dc <= 4;
+                            const onBorder = dr === 0 || dr === 6 || dc === 0 || dc === 6;
+                            setFunc(r + dr, c + dc, inOuter && (onBorder || inInner));
+                        }
+                    }
+                };
+                placeFinder(0, 0);
+                placeFinder(0, size - 7);
+                placeFinder(size - 7, 0);
+
+                // Alignment patterns
+                const centers = spec[6];
+                for (const r of centers) {
+                    for (const c of centers) {
+                        if ((r === 6 && c === 6) || (r === 6 && c === size - 7) || (r === size - 7 && c === 6)) continue;
+                        for (let dr = -2; dr <= 2; dr++) {
+                            for (let dc = -2; dc <= 2; dc++) {
+                                const dark = Math.max(Math.abs(dr), Math.abs(dc)) !== 1;
+                                setFunc(r + dr, c + dc, dark);
+                            }
+                        }
+                    }
+                }
+
+                // Timing patterns
+                for (let i = 8; i < size - 8; i++) {
+                    if (!reserved[6][i]) setFunc(6, i, i % 2 === 0);
+                    if (!reserved[i][6]) setFunc(i, 6, i % 2 === 0);
+                }
+
+                // Reserve format info & dark module
+                setFunc(size - 8, 8, true);
+                for (let i = 0; i < 9; i++) {
+                    if (!reserved[8][i]) reserved[8][i] = 1;
+                    if (!reserved[i][8]) reserved[i][8] = 1;
+                }
+                for (let i = 0; i < 8; i++) {
+                    if (!reserved[8][size - 1 - i]) reserved[8][size - 1 - i] = 1;
+                    if (!reserved[size - 1 - i][8]) reserved[size - 1 - i][8] = 1;
+                }
+                if (ver >= 7) {
+                    for (let i = 0; i < 6; i++) {
+                        for (let j = 0; j < 3; j++) {
+                            reserved[size - 11 + j][i] = 1;
+                            reserved[i][size - 11 + j] = 1;
+                        }
+                    }
+                }
+
+                // Zigzag data placement with Mask 0 ((r + c) % 2 === 0)
+                let bitIdx = 0;
+                let upward = true;
+                for (let right = size - 1; right >= 1; right -= 2) {
+                    if (right === 6) right = 5;
+                    for (let step = 0; step < size; step++) {
+                        const r = upward ? size - 1 - step : step;
+                        for (let dx = 0; dx < 2; dx++) {
+                            const c = right - dx;
+                            if (!reserved[r][c]) {
+                                let bit = bitIdx < codewordBits.length ? codewordBits[bitIdx++] : 0;
+                                if ((r + c) % 2 === 0) bit ^= 1;
+                                grid[r][c] = bit ? 1 : -1;
+                            }
+                        }
+                    }
+                    upward = !upward;
+                }
+
+                // Format info for ECC M (00) + Mask 0 (000) -> 101010000010010
+                const fmtBits = [1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0];
+                const fmtCoords1 = [[8,0],[8,1],[8,2],[8,3],[8,4],[8,5],[8,7],[8,8],[7,8],[5,8],[4,8],[3,8],[2,8],[1,8],[0,8]];
+                const fmtCoords2 = [[size-1,8],[size-2,8],[size-3,8],[size-4,8],[size-5,8],[size-6,8],[size-7,8],[8,size-8],[8,size-7],[8,size-6],[8,size-5],[8,size-4],[8,size-3],[8,size-2],[8,size-1]];
+                for (let i = 0; i < 15; i++) {
+                    grid[fmtCoords1[i][0]][fmtCoords1[i][1]] = fmtBits[i] ? 1 : -1;
+                    grid[fmtCoords2[i][0]][fmtCoords2[i][1]] = fmtBits[i] ? 1 : -1;
+                }
+
+                // Version info for ver >= 7
+                if (ver >= 7) {
+                    const verTable = { 7: 0x07c94, 8: 0x085bc, 9: 0x09a99, 10: 0x0a4d3 };
+                    const vBits = verTable[ver];
+                    for (let i = 0; i < 18; i++) {
+                        const bit = ((vBits >>> i) & 1) ? 1 : -1;
+                        const a = Math.floor(i / 3), b = i % 3;
+                        grid[size - 11 + b][a] = bit;
+                        grid[a][size - 11 + b] = bit;
+                    }
+                }
+
+                return { grid, size };
+            }
+
+            function toSVG(text, fg = '#2d266b', bg = '#ffffff') {
+                const { grid, size } = encodeBytes(text);
+                const quiet = 2;
+                const dim = size + quiet * 2;
+                let rects = '';
+                for (let r = 0; r < size; r++) {
+                    for (let c = 0; c < size; c++) {
+                        if (grid[r][c] === 1) {
+                            rects += `<rect x="${c + quiet}" y="${r + quiet}" width="1" height="1" fill="${fg}"/>`;
+                        }
+                    }
+                }
+                return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${dim} ${dim}" shape-rendering="crispEdges" class="w-full h-full rounded-xl"><rect width="${dim}" height="${dim}" fill="${bg}"/>${rects}</svg>`;
+            }
+
+            return { toSVG };
+        })();
+
+        // ==========================================
+        // 1. DATA: 4 JURUSAN, 27 ANGGOTA LENGKAP & 13 BUDAYA
+        // ==========================================
+        const jurusanData = [
+            {
+                code: 'TKJ',
+                name: 'Teknik Komputer & Jaringan (TJKT)',
+                color: 'bg-pru-cyan/15 text-pru-cyan border-pru-cyan/30',
+                role: 'Mengelola infrastruktur jaringan, dukungan teknis perangkat keras/lunak, website, dan sistem digital Prudent Media 003.'
+            },
+            {
+                code: 'DKV',
+                name: 'Desain Komunikasi Visual',
+                color: 'bg-pru-orange/15 text-pru-orange border-pru-orange/30',
+                role: 'Bertanggung jawab atas identitas visual, desain grafis, fotografi, videografi, serta produksi konten kreatif promosi sekolah.'
+            },
+            {
+                code: 'AKL',
+                name: 'Akuntansi & Keuangan Lembaga',
+                color: 'bg-pru-lime/20 text-emerald-800 border-pru-lime/40',
+                role: 'Mengatur pencatatan anggaran, arus kas operasional, transparansi keuangan proyek, dan laporan keuangan organisasi.'
+            },
+            {
+                code: 'MPLB',
+                name: 'Manajemen Perkantoran & Layanan Bisnis',
+                color: 'bg-pru-navy/10 text-pru-navy border-pru-navy/25',
+                role: 'Mengelola administrasi kesekretariatan, arsip dokumen, jadwal operasional, resepsionis, dan layanan komunikasi bisnis.'
+            }
+        ];
+
+        // All 27 verified members from Biodata PDF, ID Card PDF, and Struktur Organisasi
+        const divisionsData = [
+            {
+                id: 'ketua',
+                category: 'inti',
+                title: 'Pimpinan Utama',
+                badgeColor: 'bg-pru-navy text-white',
+                accentBorder: 'border-t-4 border-t-pru-navy',
+                description: 'Memimpin arah strategis, mengawasi seluruh divisi, dan mengesahkan kebijakan operasional Prudent Media 003.',
+                members: [
+                    {
+                        id: 'adhitya',
+                        name: 'Adhitya Sahid Pratama',
+                        nis: '1244335',
+                        role: 'Ketua',
+                        tagTitle: 'KETUA',
+                        kelas: 'XII TKJ (XII/12 TJKT)',
+                        cardClass: 'XII/12 TJKT',
+                        isLead: true
+                    }
+                ]
+            },
+            {
+                id: 'sekretaris',
+                category: 'inti',
+                title: 'Sekretaris & Administrasi',
+                badgeColor: 'bg-pru-cyan text-white',
+                accentBorder: 'border-t-4 border-t-pru-cyan',
+                description: 'Mengelola administrasi surat-menyurat, notulensi rapat, absensi staf, dan dokumentasi arsip organisasi.',
+                members: [
+                    {
+                        id: 'maulana',
+                        name: 'Maulana Yusuf Saputra',
+                        nis: '1244321',
+                        role: 'Sekretaris',
+                        tagTitle: 'SEKRETARIS',
+                        kelas: 'XII MPLB',
+                        cardClass: 'XII/12 MPLB',
+                        isLead: true
+                    },
+                    {
+                        id: 'arfan',
+                        name: 'Arfan Miftah Dildar',
+                        nis: 'Terdaftar di ID Card',
+                        role: 'Staf Sekre',
+                        tagTitle: 'STAF SEKRE',
+                        kelas: 'XI MPLB',
+                        cardClass: 'XI/11 MPLB',
+                        isLead: false
+                    }
+                ]
+            },
+            {
+                id: 'keuangan',
+                category: 'keuangan-hrd',
+                title: 'Divisi Keuangan',
+                badgeColor: 'bg-pru-lime text-pru-navy',
+                accentBorder: 'border-t-4 border-t-pru-lime',
+                description: 'Mengelola perencanaan anggaran, pembukuan transaksi, dan pelaporan keuangan Prudent Media 003.',
+                members: [
+                    {
+                        id: 'khayla',
+                        name: 'Khayla Nada Salsabila',
+                        nis: '1244277',
+                        role: 'Manager Accounting (Keuangan)',
+                        tagTitle: 'KEUANGAN',
+                        kelas: 'XII AKL',
+                        cardClass: 'XII/12 AKL',
+                        isLead: true
+                    },
+                    {
+                        id: 'alea',
+                        name: 'Alea Intan Cahyani',
+                        nis: '1254387',
+                        role: 'Staff Keuangan',
+                        tagTitle: 'STAFF KEUANGAN',
+                        kelas: 'XI AKL',
+                        cardClass: 'XI/11 AKL',
+                        isLead: false
+                    }
+                ]
+            },
+            {
+                id: 'hrd',
+                category: 'keuangan-hrd',
+                title: 'Divisi HRD',
+                badgeColor: 'bg-emerald-600 text-white',
+                accentBorder: 'border-t-4 border-t-emerald-600',
+                description: 'Mengawasi kedisiplinan SOP, penegakan 13 Budaya Kantor, evaluasi kinerja anggota, dan pengembangan SDM.',
+                members: [
+                    {
+                        id: 'jesica',
+                        name: 'Jesica Tjahyadi',
+                        nis: '1244371',
+                        role: 'HRD',
+                        tagTitle: 'HRD',
+                        kelas: 'XII MPLB',
+                        cardClass: 'XII/12 MPLB',
+                        isLead: true
+                    },
+                    {
+                        id: 'vania',
+                        name: 'Vania Alfero Laily',
+                        nis: '01077858',
+                        role: 'Staff HRD',
+                        tagTitle: 'STAFF HRD',
+                        kelas: 'XI MPLB',
+                        cardClass: 'XI/11 MPLB',
+                        isLead: false
+                    }
+                ]
+            },
+            {
+                id: 'creative',
+                category: 'creative-marketing',
+                title: 'Creative & Visual Desain',
+                badgeColor: 'bg-pru-orange text-white',
+                accentBorder: 'border-t-4 border-t-pru-orange',
+                description: 'Merancang konsep visual, desain grafis, konten multimedia, dan karya kreatif untuk promosi sekolah.',
+                members: [
+                    {
+                        id: 'latief',
+                        name: 'Latief Akbar Yudhantoro',
+                        nis: '1244292',
+                        role: 'Creative dan Visual Desain',
+                        tagTitle: 'CREATIVE',
+                        kelas: 'XII DKV',
+                        cardClass: 'XII/12 DKV',
+                        isLead: true
+                    },
+                    {
+                        id: 'adriyanto',
+                        name: 'Adriyanto',
+                        nis: '1254404',
+                        role: 'Staff Desain',
+                        tagTitle: 'STAFF DESAIN',
+                        kelas: 'XI DKV',
+                        cardClass: 'XI/11 DKV',
+                        isLead: false
+                    },
+                    {
+                        id: 'reva',
+                        name: 'Reva Aprilia',
+                        nis: '1254525',
+                        role: 'Staff Desain',
+                        tagTitle: 'STAFF DESAIN',
+                        kelas: 'XI DKV',
+                        cardClass: 'XI/11 DKV',
+                        isLead: false
+                    },
+                    {
+                        id: 'adin',
+                        name: 'Muhammad Adin Fathurumi',
+                        nis: '23247135',
+                        role: 'Staff Desain',
+                        tagTitle: 'STAFF DESAIN',
+                        kelas: 'X DKV',
+                        cardClass: 'X/10 DKV',
+                        isLead: false
+                    },
+                    {
+                        id: 'nadira',
+                        name: 'Nadira Putri Cahyanindhita',
+                        nis: '10264595',
+                        role: 'Staff Desain',
+                        tagTitle: 'STAFF DESAIN',
+                        kelas: 'X DKV',
+                        cardClass: 'X/10 DKV',
+                        isLead: false
+                    }
+                ]
+            },
+            {
+                id: 'marketing',
+                category: 'creative-marketing',
+                title: 'Divisi Marketing',
+                badgeColor: 'bg-amber-500 text-white',
+                accentBorder: 'border-t-4 border-t-amber-500',
+                description: 'Menyusun strategi kampanye promosi, pengelolaan media sosial, dan pemasaran layanan kreatif.',
+                members: [
+                    {
+                        id: 'rosita',
+                        name: 'Rosita Ramadani',
+                        nis: '10264559',
+                        role: 'Marketing / Staff Marketing',
+                        tagTitle: 'MARKETING',
+                        kelas: 'X AKL',
+                        cardClass: 'X/10 AKL',
+                        isLead: true
+                    },
+                    {
+                        id: 'apriyana',
+                        name: 'Apriyana',
+                        nis: '10264648',
+                        role: 'Staff Marketing',
+                        tagTitle: 'STAFF MARKETING',
+                        kelas: 'X MPLB 2',
+                        cardClass: 'X/10 MPLB 2',
+                        isLead: false
+                    },
+                    {
+                        id: 'silva',
+                        name: 'Silva Apriani',
+                        nis: '10264561',
+                        role: 'Staff Marketing',
+                        tagTitle: 'MARKETING',
+                        kelas: 'X AKL',
+                        cardClass: 'X/10 AKL',
+                        isLead: false
+                    },
+                    {
+                        id: 'siti',
+                        name: 'Siti Nurhafizah',
+                        nis: '0101561062',
+                        role: 'Staff Marketing',
+                        tagTitle: 'STAF MARKETING',
+                        kelas: 'XI AKL',
+                        cardClass: 'XI/11 AKL',
+                        isLead: false
+                    }
+                ]
+            },
+            {
+                id: 'humas',
+                category: 'humas-it',
+                title: 'Divisi Humas',
+                badgeColor: 'bg-sky-600 text-white',
+                accentBorder: 'border-t-4 border-t-sky-600',
+                description: 'Menjaga hubungan komunikasi internal maupun eksternal sekolah, publikasi informasi, dan kemitraan.',
+                members: [
+                    {
+                        id: 'mirza',
+                        name: 'Mirza Pratama Afmal',
+                        nis: '1254436',
+                        role: 'Humas',
+                        tagTitle: 'HUMAS',
+                        kelas: 'XI DKV',
+                        cardClass: 'XI/11 DKV',
+                        isLead: true
+                    },
+                    {
+                        id: 'vildhan',
+                        name: 'Vildhan J. Kholid',
+                        nis: '10264723',
+                        role: 'Staff Humas',
+                        tagTitle: 'STAF HUMAS',
+                        kelas: 'X TKJ 1',
+                        cardClass: 'X/10 TKJ 1',
+                        isLead: false
+                    },
+                    {
+                        id: 'michella',
+                        name: 'Michella Atikha Putri',
+                        nis: '10264665',
+                        role: 'Staff Humas',
+                        tagTitle: 'STAF HUMAS',
+                        kelas: 'X MPLB 2',
+                        cardClass: 'X/10 MPLB 2',
+                        isLead: false
+                    }
+                ]
+            },
+            {
+                id: 'it',
+                category: 'humas-it',
+                title: 'Divisi IT',
+                badgeColor: 'bg-indigo-600 text-white',
+                accentBorder: 'border-t-4 border-t-indigo-600',
+                description: 'Bertanggung jawab atas pengembangan sistem digital, pemeliharaan perangkat IT, dan dukungan teknis operasional.',
+                members: [
+                    {
+                        id: 'wahyu',
+                        name: 'Wahyu Tri Romadhoni',
+                        nis: '1254511',
+                        role: 'IT',
+                        tagTitle: 'DIVISI IT',
+                        kelas: 'XI TKJ 2 (XI/11 TJKT 2)',
+                        cardClass: 'XI/11 TJKT 2',
+                        isLead: true
+                    },
+                    {
+                        id: 'rajwa',
+                        name: 'Rajwa Syabani Puteri',
+                        nis: '1254507',
+                        role: 'Staff IT',
+                        tagTitle: 'STAFF IT',
+                        kelas: 'XI TKJ 1 (XI/11 TJKT 1)',
+                        cardClass: 'XI/11 TJKT 1',
+                        isLead: false
+                    },
+                    {
+                        id: 'khahfi',
+                        name: 'Muhammad Khahfi Arizzki',
+                        nis: '10264744',
+                        role: 'Staff IT',
+                        tagTitle: 'STAF IT',
+                        kelas: 'X TKJ 2',
+                        cardClass: 'X/10 TKJ 2',
+                        isLead: false
+                    },
+                    {
+                        id: 'fathan',
+                        name: 'Muhammad Fathan Anshori',
+                        nis: '2324708272',
+                        role: 'Staff IT',
+                        tagTitle: 'STAFF IT',
+                        kelas: 'X TKJ 1 (X/10 TJKT 1)',
+                        cardClass: 'X/10 TJKT 1',
+                        isLead: false
+                    }
+                ]
+            },
+            {
+                id: 'resepsionis',
+                category: 'pelayanan',
+                title: 'Resepsionis',
+                badgeColor: 'bg-teal-600 text-white',
+                accentBorder: 'border-t-4 border-t-teal-600',
+                description: 'Menyambut tamu dengan prinsip 5S, mengelola buku tamu, dan memberikan informasi layanan kantor.',
+                members: [
+                    {
+                        id: 'angelina',
+                        name: 'Angelina Setiawan',
+                        nis: 'Terdaftar di ID Card',
+                        role: 'Resepsionis',
+                        tagTitle: 'RESEPSIONIS',
+                        kelas: 'X MPLB 1',
+                        cardClass: 'X/10 MPLB 1',
+                        isLead: false
+                    },
+                    {
+                        id: 'zulfa',
+                        name: 'Zulfa Hapni',
+                        nis: 'Terdaftar di ID Card',
+                        role: 'Resepsionis',
+                        tagTitle: 'RESEPSIONIS',
+                        kelas: 'X MPLB 2',
+                        cardClass: 'X/10 MPLB 2',
+                        isLead: false
+                    }
+                ]
+            },
+            {
+                id: 'pramusaji',
+                category: 'pelayanan',
+                title: 'Pramusaji / Pramukantor',
+                badgeColor: 'bg-rose-600 text-white',
+                accentBorder: 'border-t-4 border-t-rose-600',
+                description: 'Menjaga kenyamanan, kebersihan jamuan tamu, serta mendukung kelancaran pelayanan operasional kantor.',
+                members: [
+                    {
+                        id: 'ilham',
+                        name: 'Muhammad Ilham Prawiro',
+                        nis: '23247096',
+                        role: 'Pramusaji / Pramukantor',
+                        tagTitle: 'PRAMUKANTOR',
+                        kelas: 'X MP 2 / X MPLB 2',
+                        cardClass: 'X/10 MPLB 2',
+                        isLead: false
+                    },
+                    {
+                        id: 'alfatar',
+                        name: 'Muhammad Alfatar',
+                        nis: '10264627',
+                        role: 'Pramusaji / Pramukantor',
+                        tagTitle: 'PRAMUKANTOR',
+                        kelas: 'X MP 1 / X MPLB 2',
+                        cardClass: 'X/10 MPLB 2',
+                        isLead: false
+                    }
+                ]
+            }
+        ];
+
+        const budayaList = [
+            "Anggota dan Ketua Komunitas diharuskan datang tepat waktu.",
+            "Anggota dan Ketua Komunitas datang dengan kondisi sudah siap bekerja.",
+            "Membersihkan dan merapihkan ruangan setiap datang dan pulang.",
+            "Melakukan sholawat setiap pagi.",
+            "Membentuk suasana yang menyenangkan.",
+            "Lingkungan kerja produktif.",
+            "Memberikan pelayanan dengan sikap yang baik, penuh pengabdian, dan adil.",
+            "Bertanggung jawab atas tugas yang diberikan.",
+            "Komunikasi yang terbuka dan jujur.",
+            "Kerja sama yang baik antar tim.",
+            "Memberikan apresiasi dan motivasi sesama Anggota dan Ketua Komunitas.",
+            "Berpakaian sopan dan rapih.",
+            "Menerapkan 5S (Salam, Sapa, Senyum, Sopan, Santun)."
+        ];
+
+        // ==========================================
+        // 2. RENDER FUNCTIONS
+        // ==========================================
+        function renderJurusan() {
+            const container = document.getElementById('jurusan-grid');
+            container.innerHTML = jurusanData.map((j, idx) => `
+                <button type="button" onclick="showJurusanDetail(${idx})" class="text-left p-5 rounded-2xl bg-white border border-slate-200 hover:border-pru-cyan shadow-sm card-hover focus:outline-none group">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="px-3 py-1 rounded-xl text-xs font-extrabold border ${j.color}">${j.code}</span>
+                        <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-400 group-hover:text-pru-cyan transition"></i>
+                    </div>
+                    <h4 class="font-display font-bold text-sm sm:text-base text-pru-navy leading-snug">${j.name}</h4>
+                    <p class="text-xs text-slate-500 mt-2 line-clamp-2">${j.role}</p>
+                </button>
+            `).join('');
+        }
+
+        let activeFilter = 'all';
+        let searchQuery = '';
+
+        function renderOrganization() {
+            const container = document.getElementById('org-container');
+            const emptyState = document.getElementById('org-empty');
+            if (!container || !emptyState) return;
+            const query = searchQuery.toLowerCase().trim();
+
+            const filteredDivisions = divisionsData
+                .filter(div => activeFilter === 'all' || div.category === activeFilter)
+                .map(div => {
+                    const matchedMembers = div.members.filter(m => 
+                        m.name.toLowerCase().includes(query) || 
+                        m.role.toLowerCase().includes(query) ||
+                        m.nis.toLowerCase().includes(query) ||
+                        m.kelas.toLowerCase().includes(query) ||
+                        div.title.toLowerCase().includes(query)
+                    );
+                    return { ...div, members: matchedMembers };
+                })
+                .filter(div => div.members.length > 0);
+
+            if (filteredDivisions.length === 0) {
+                container.innerHTML = '';
+                emptyState.classList.remove('hidden');
+                return;
+            }
+
+            emptyState.classList.add('hidden');
+            container.innerHTML = filteredDivisions.map(div => `
+                <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm card-hover flex flex-col justify-between ${div.accentBorder}">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <h3 class="font-display font-bold text-lg text-pru-navy">${div.title}</h3>
+                            <span class="px-2.5 py-1 rounded-lg text-[11px] font-bold ${div.badgeColor}">${div.members.length} Orang</span>
+                        </div>
+                        <p class="text-xs text-slate-500 mb-5 leading-relaxed">${div.description}</p>
+
+                        <div class="space-y-2.5">
+                            ${div.members.map(member => `
+                                <button type="button" onclick="openMemberModal('${member.id}')" class="w-full text-left flex items-center justify-between p-3 rounded-2xl ${member.isLead ? 'bg-pru-navy/5 border border-pru-navy/15' : 'bg-slate-50 border border-slate-100'} hover:border-pru-cyan hover:bg-white hover:shadow-sm transition group">
+                                    <div class="flex items-center gap-3 min-w-0">
+                                        <div class="w-9 h-9 rounded-xl ${member.isLead ? 'bg-pru-navy text-white' : 'bg-white text-pru-navy border border-slate-200'} font-display font-bold text-xs flex items-center justify-center shrink-0 group-hover:bg-pru-cyan group-hover:text-white transition">
+                                            ${getInitials(member.name)}
+                                        </div>
+                                        <div class="min-w-0">
+                                            <div class="text-sm font-bold text-pru-navy truncate group-hover:text-pru-cyan transition">${member.name}</div>
+                                            <div class="text-[11px] font-medium ${member.isLead ? 'text-pru-cyan font-semibold' : 'text-slate-500'} truncate">${member.role} • ${member.kelas}</div>
+                                        </div>
+                                    </div>
+                                    <span class="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-slate-200/70 group-hover:bg-pru-navy group-hover:text-white text-[10px] font-bold text-slate-600 shrink-0 ml-2 transition">
+                                        <i data-lucide="qr-code" class="w-3 h-3"></i>
+                                        ID
+                                    </span>
+                                </button>
+                            `).join('')}
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+
+            lucide.createIcons();
+        }
+
+        function renderBudaya() {
+            const container = document.getElementById('budaya-grid');
+            container.innerHTML = budayaList.map((item, index) => {
+                const num = String(index + 1).padStart(2, '0');
+                const isLast = index === 12;
+                return `
+                    <div class="p-5 rounded-2xl ${isLast ? 'bg-pru-lime/15 border-pru-lime' : 'bg-slate-50 border-slate-200/80'} border flex items-start gap-3.5 card-hover">
+                        <span class="w-8 h-8 rounded-xl ${isLast ? 'bg-pru-navy text-pru-lime' : 'bg-white text-pru-navy border border-slate-200'} font-display font-extrabold text-xs flex items-center justify-center shrink-0">
+                            ${num}
+                        </span>
+                        <p class="text-sm font-semibold text-pru-navy leading-relaxed">${item}</p>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // ==========================================
+        // 3. INTERACTIVE HELPERS, NAME TAG & QR MODAL
+        // ==========================================
+        function getInitials(name) {
+            return name.replace(/\./g, '').split(' ').filter(Boolean).slice(0, 2).map(n => n[0]).join('').toUpperCase();
+        }
+
+        let currentCardView = 'front'; // 'front' | 'back' | 'both'
+        let activeMemberData = null;
+
+        function buildVerificationPayload(member, div) {
+            return [
+                'PRUDENT MEDIA 003 (KG-PCC)',
+                `Nama: ${member.name}`,
+                `NIS: ${member.nis}`,
+                `Jabatan: ${member.role}`,
+                `Divisi: ${div.title}`,
+                `Kelas: ${member.kelas}`,
+                'SMK Prudent School'
+            ].join('\n');
+        }
+
+        function openMemberModal(memberIdOrName) {
+            let foundMember = null;
+            let foundDiv = null;
+
+            for (const div of divisionsData) {
+                const m = div.members.find(x => x.id === memberIdOrName || x.name === memberIdOrName);
+                if (m) {
+                    foundMember = m;
+                    foundDiv = div;
+                    break;
+                }
+            }
+
+            if (!foundMember) return;
+
+            activeMemberData = { member: foundMember, div: foundDiv };
+            currentCardView = 'front';
+
+            const modalBox = document.getElementById('modal-box');
+            modalBox.classList.remove('max-w-lg');
+            modalBox.classList.add('max-w-3xl');
+
+            renderMemberModalContent();
+            openModal();
+        }
+
+        function setCardViewMode(mode) {
+            currentCardView = mode;
+            renderMemberModalContent();
+            lucide.createIcons();
+        }
+
+        function renderMemberModalContent() {
+            if (!activeMemberData) return;
+            const { member, div } = activeMemberData;
+            const qrPayload = buildVerificationPayload(member, div);
+            const qrSvgMarkup = PureQR.toSVG(qrPayload, '#2d266b', '#ffffff');
+
+            // Name Tag Front Card HTML (Matching uploaded Indigo Purple + Geometric Circles + Vertical Role Typography)
+            const frontCardHTML = `
+                <div class="w-[248px] sm:w-[262px] mx-auto rounded-2xl overflow-hidden shadow-xl border border-indigo-900/40 id-card-bg text-white relative select-none flex flex-col justify-between aspect-[3/4.4]">
+                    <!-- Lanyard Punch Slot -->
+                    <div class="pt-3 flex justify-center relative z-20">
+                        <div class="w-12 h-2.5 rounded-full bg-slate-900/50 border border-white/20"></div>
+                    </div>
+
+                    <!-- Overlapping Purple-to-White Crescent/Circle Accents (Right Side) -->
+                    <div class="absolute right-[-36px] top-[14%] w-44 h-44 rounded-full bg-indigo-500/20 pointer-events-none"></div>
+                    <div class="absolute right-[-24px] top-[24%] w-36 h-36 rounded-full bg-purple-500/35 pointer-events-none"></div>
+                    <div class="absolute right-[-14px] top-[34%] w-28 h-28 rounded-full bg-gradient-to-b from-white/95 via-indigo-200/80 to-indigo-900/40 pointer-events-none"></div>
+
+                    <!-- Main Body: Vertical Role Text on Left + Portrait/Initials & Identity -->
+                    <div class="relative z-10 flex-1 flex px-3.5 pt-2 pb-4">
+                        <!-- Left Vertical Role Typography with Faded Ghost Duplicate -->
+                        <div class="w-14 shrink-0 flex items-center justify-center relative overflow-hidden">
+                            <span class="id-vertical-text font-display font-extrabold text-[23px] tracking-wider text-white uppercase leading-none whitespace-nowrap">
+                                ${member.tagTitle}
+                            </span>
+                            <span class="id-vertical-text font-display font-extrabold text-[23px] tracking-wider text-white/20 uppercase leading-none whitespace-nowrap -ml-2">
+                                ${member.tagTitle}
+                            </span>
+                        </div>
+
+                        <!-- Right Member Portrait Avatar + Name + Class -->
+                        <div class="flex-1 flex flex-col items-center justify-end text-center pl-1 pb-1">
+                            <!-- Stylized Avatar Circle -->
+                            <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-gradient-to-b from-slate-100 to-indigo-100 p-1 shadow-lg mb-3 relative">
+                                <div class="w-full h-full rounded-full bg-gradient-to-br from-pru-navy via-[#2d266b] to-pru-cyan flex flex-col items-center justify-center text-white relative overflow-hidden">
+                                    <span class="font-display font-extrabold text-2xl sm:text-3xl tracking-tight">${getInitials(member.name)}</span>
+                                    <span class="text-[9px] font-bold tracking-widest uppercase text-pru-lime mt-0.5">003</span>
+                                </div>
+                                <span class="absolute bottom-0 right-0 w-7 h-7 rounded-full bg-pru-lime text-pru-navy border-2 border-[#2d266b] flex items-center justify-center shadow">
+                                    <i data-lucide="badge-check" class="w-4 h-4"></i>
+                                </span>
+                            </div>
+
+                            <!-- Full Name & Class -->
+                            <div class="bg-[#1e184d]/75 backdrop-blur-xs px-2.5 py-2 rounded-xl border border-white/15 w-full">
+                                <div class="font-display font-extrabold text-xs sm:text-[13px] text-white uppercase leading-tight tracking-wide">
+                                    ${member.name}
+                                </div>
+                                <div class="text-[11px] font-bold text-pru-lime mt-0.5 tracking-wider">
+                                    ${member.cardClass}
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Footer Strip -->
+                    <div class="relative z-10 bg-[#1b1645] py-2 px-3 text-center border-t border-white/10">
+                        <div class="text-[10px] font-extrabold tracking-[0.2em] text-white uppercase">PRUDENT MEDIA 03</div>
+                        <div class="text-[8px] font-semibold tracking-[0.25em] text-indigo-300 uppercase">KELOMPOK 03</div>
+                    </div>
+                </div>
+            `;
+
+            // Name Tag Back Card HTML (Matching uploaded "PRUDENT MEDIA 03" + "SCAN ME!" + Real Scannable QR)
+            const backCardHTML = `
+                <div class="w-[248px] sm:w-[262px] mx-auto rounded-2xl overflow-hidden shadow-xl border border-indigo-900/40 id-card-bg text-white relative select-none flex flex-col justify-between aspect-[3/4.4]">
+                    <!-- Lanyard Punch Slot -->
+                    <div class="pt-3 flex justify-center relative z-20">
+                        <div class="w-12 h-2.5 rounded-full bg-slate-900/50 border border-white/20"></div>
+                    </div>
+
+                    <!-- Subtle Geometric Circle Accents -->
+                    <div class="absolute left-[-30px] bottom-[18%] w-36 h-36 rounded-full bg-purple-500/20 pointer-events-none"></div>
+                    <div class="absolute right-[-25px] top-[15%] w-32 h-32 rounded-full bg-indigo-400/15 pointer-events-none"></div>
+
+                    <!-- Back Card Content -->
+                    <div class="relative z-10 flex-1 flex flex-col items-center justify-center px-5 text-center">
+                        <!-- Mini PruMedia Emblem -->
+                        <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 border border-white/15 mb-3">
+                            <span class="w-2 h-2 rounded-full bg-pru-lime"></span>
+                            <span class="text-[10px] font-extrabold tracking-[0.18em] text-white uppercase">PRUDENT MEDIA 03</span>
+                        </div>
+
+                        <!-- Scannable QR Box -->
+                        <div class="w-40 h-40 sm:w-44 sm:h-44 p-2.5 bg-white rounded-2xl shadow-lg border-2 border-pru-cyan/60 flex items-center justify-center" id="member-qr-container">
+                            ${qrSvgMarkup}
+                        </div>
+
+                        <!-- SCAN ME! Badge -->
+                        <div class="mt-3.5">
+                            <div class="font-display font-extrabold text-lg tracking-[0.16em] text-white uppercase">SCAN ME!</div>
+                            <div class="text-[10px] text-indigo-200 mt-0.5">Verifikasi Digital • NIS: ${member.nis}</div>
+                        </div>
+                    </div>
+
+                    <!-- Footer Strip -->
+                    <div class="relative z-10 bg-[#1b1645] py-2 px-3 text-center border-t border-white/10">
+                        <div class="text-[9px] font-semibold tracking-[0.18em] text-indigo-200 uppercase">SMK PRUDENT SCHOOL</div>
+                    </div>
+                </div>
+            `;
+
+            let cardsDisplayHTML = '';
+            if (currentCardView === 'front') {
+                cardsDisplayHTML = frontCardHTML;
+            } else if (currentCardView === 'back') {
+                cardsDisplayHTML = backCardHTML;
+            } else {
+                cardsDisplayHTML = `
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 items-center">
+                        <div>
+                            <div class="text-center text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2">Tampak Depan</div>
+                            ${frontCardHTML}
+                        </div>
+                        <div>
+                            <div class="text-center text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2">Tampak Belakang (QR)</div>
+                            ${backCardHTML}
+                        </div>
+                    </div>
+                `;
+            }
+
+            const isBoth = currentCardView === 'both';
+
+            const modalContent = document.getElementById('modal-content');
+            modalContent.innerHTML = `
+                <div class="space-y-5">
+                    <!-- Modal Top Header -->
+                    <div class="pr-8">
+                        <div class="flex flex-wrap items-center gap-2 mb-1">
+                            <span class="px-2.5 py-0.5 rounded-lg text-xs font-bold ${div.badgeColor}">${div.title}</span>
+                            <span class="px-2.5 py-0.5 rounded-lg text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">Anggota Aktif 003</span>
+                        </div>
+                        <h3 class="font-display font-extrabold text-xl sm:text-2xl text-pru-navy">Kartu Identitas & Biodata Anggota</h3>
+                    </div>
+
+                    <!-- View Mode Toggle Bar -->
+                    <div class="flex flex-wrap items-center justify-between gap-2 p-2 rounded-2xl bg-slate-100 border border-slate-200">
+                        <div class="flex items-center gap-1.5 flex-wrap">
+                            <button type="button" onclick="setCardViewMode('front')" class="px-3 py-1.5 rounded-xl text-xs font-bold transition ${currentCardView === 'front' ? 'bg-pru-navy text-white shadow-xs' : 'text-slate-600 hover:bg-white'}">
+                                Name Tag Depan
+                            </button>
+                            <button type="button" onclick="setCardViewMode('back')" class="px-3 py-1.5 rounded-xl text-xs font-bold transition ${currentCardView === 'back' ? 'bg-pru-navy text-white shadow-xs' : 'text-slate-600 hover:bg-white'}">
+                                Belakang + QR Code
+                            </button>
+                            <button type="button" onclick="setCardViewMode('both')" class="px-3 py-1.5 rounded-xl text-xs font-bold transition ${currentCardView === 'both' ? 'bg-pru-navy text-white shadow-xs' : 'text-slate-600 hover:bg-white'}">
+                                Lihat Keduanya
+                            </button>
+                        </div>
+                        <button type="button" onclick="downloadMemberQR()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-pru-cyan hover:bg-pru-navy text-white text-xs font-bold transition shadow-xs">
+                            <i data-lucide="download" class="w-3.5 h-3.5"></i>
+                            Unduh QR PNG
+                        </button>
+                    </div>
+
+                    <!-- Main Content Grid: ID Card Preview + Biodata Data Pribadi -->
+                    <div class="grid grid-cols-1 ${isBoth ? '' : 'md:grid-cols-12'} gap-6 items-start">
+                        <!-- Left Column: Interactive ID Card -->
+                        <div class="${isBoth ? '' : 'md:col-span-5'} flex flex-col items-center bg-slate-50 p-4 rounded-3xl border border-slate-200/80">
+                            ${cardsDisplayHTML}
+                            ${!isBoth ? `
+                                <button type="button" onclick="setCardViewMode('${currentCardView === 'front' ? 'back' : 'front'}')" class="mt-3.5 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-white hover:bg-slate-100 text-pru-navy border border-slate-200 text-xs font-bold shadow-xs transition">
+                                    <i data-lucide="refresh-cw" class="w-3.5 h-3.5 text-pru-cyan"></i>
+                                    Putar Kartu (${currentCardView === 'front' ? 'Lihat QR Belakang' : 'Lihat Name Tag Depan'})
+                                </button>
+                            ` : ''}
+                        </div>
+
+                        <!-- Right Column: Structured Biodata / Data Pribadi -->
+                        <div class="${isBoth ? '' : 'md:col-span-7'} space-y-4">
+                            <div class="bg-slate-50 rounded-3xl p-5 border border-slate-200 space-y-3.5">
+                                <div class="flex items-center justify-between border-b border-slate-200 pb-2.5">
+                                    <span class="font-display font-extrabold text-sm uppercase tracking-wider text-pru-navy">Biodata • Data Pribadi</span>
+                                    <span class="text-[11px] font-bold text-pru-cyan">KG-PCC 003</span>
+                                </div>
+
+                                <div class="grid grid-cols-1 gap-2.5 text-sm">
+                                    <div class="p-3 rounded-2xl bg-white border border-slate-200/80">
+                                        <span class="text-[11px] font-semibold text-slate-400 uppercase block">Nama Lengkap</span>
+                                        <span class="font-display font-bold text-pru-navy text-base">${member.name}</span>
+                                    </div>
+
+                                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                                        <div class="p-3 rounded-2xl bg-white border border-slate-200/80">
+                                            <span class="text-[11px] font-semibold text-slate-400 uppercase block">Nomor Induk Siswa (NIS)</span>
+                                            <span class="font-mono font-bold text-pru-navy">${member.nis}</span>
+                                        </div>
+                                        <div class="p-3 rounded-2xl bg-white border border-slate-200/80">
+                                            <span class="text-[11px] font-semibold text-slate-400 uppercase block">Kelas & Jurusan</span>
+                                            <span class="font-bold text-pru-navy">${member.kelas}</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="p-3 rounded-2xl bg-white border border-slate-200/80">
+                                        <span class="text-[11px] font-semibold text-slate-400 uppercase block">Jabatan & Divisi</span>
+                                        <span class="font-bold text-pru-cyan">${member.role} — ${div.title}</span>
+                                    </div>
+
+                                    <div class="p-3 rounded-2xl bg-white border border-slate-200/80">
+                                        <span class="text-[11px] font-semibold text-slate-400 uppercase block">Tugas & Tanggung Jawab Divisi</span>
+                                        <p class="text-xs text-slate-600 leading-relaxed mt-0.5">${div.description}</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Action Buttons -->
+                            <div class="flex flex-wrap items-center gap-2.5">
+                                <button type="button" onclick="copyMemberBiodata()" class="flex-1 py-3 px-4 rounded-2xl bg-pru-navy hover:bg-pru-dark text-white font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2 shadow-sm">
+                                    <i data-lucide="copy" class="w-4 h-4 text-pru-lime"></i>
+                                    Salin Data Anggota
+                                </button>
+                                <button type="button" onclick="closeModal()" class="py-3 px-5 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs sm:text-sm transition">
+                                    Tutup
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function copyMemberBiodata() {
+            if (!activeMemberData) return;
+            const { member, div } = activeMemberData;
+            const summary = `BIODATA ANGGOTA PRUDENT MEDIA 003 | Nama: ${member.name} | NIS: ${member.nis} | Jabatan: ${member.role} (${div.title}) | Kelas: ${member.kelas}`;
+            copyText(summary, `Biodata ${member.name}`);
+        }
+
+        function downloadMemberQR() {
+            if (!activeMemberData) return;
+            const { member, div } = activeMemberData;
+            const qrPayload = buildVerificationPayload(member, div);
+            const svgString = PureQR.toSVG(qrPayload, '#2d266b', '#ffffff');
+
+            const canvas = document.createElement('canvas');
+            const size = 512;
+            canvas.width = size;
+            canvas.height = size + 70;
+            const ctx = canvas.getContext('2d');
+
+            const img = new Image();
+            const svgBlob = new Blob([svgString], { type: 'image/svg+xml;charset=utf-8' });
+            const url = URL.createObjectURL(svgBlob);
+
+            img.onload = function() {
+                // Background
+                ctx.fillStyle = '#2d266b';
+                ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+                // White QR panel
+                ctx.fillStyle = '#ffffff';
+                ctx.fillRect(24, 24, size - 48, size - 48);
+                ctx.drawImage(img, 36, 36, size - 72, size - 72);
+
+                // Footer label
+                ctx.fillStyle = '#ffffff';
+                ctx.font = 'bold 20px sans-serif';
+                ctx.textAlign = 'center';
+                ctx.fillText(`${member.name.toUpperCase()} (${member.nis})`, size / 2, size + 18);
+                ctx.fillStyle = '#8CC63F';
+                ctx.font = 'bold 15px sans-serif';
+                ctx.fillText(`PRUDENT MEDIA 003 • ${member.tagTitle}`, size / 2, size + 44);
+
+                URL.revokeObjectURL(url);
+
+                const link = document.createElement('a');
+                link.download = `QR-PrudentMedia003-${member.name.replace(/\s+/g, '_')}.png`;
+                link.href = canvas.toDataURL('image/png');
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+                showToast(`QR Code ${member.name} berhasil diunduh!`);
+            };
+            img.src = url;
+        }
+
+        function showJurusanDetail(index) {
+            const modalBox = document.getElementById('modal-box');
+            modalBox.classList.remove('max-w-3xl');
+            modalBox.classList.add('max-w-lg');
+
+            const j = jurusanData[index];
+            const modalContent = document.getElementById('modal-content');
+            modalContent.innerHTML = `
+                <div class="space-y-4">
+                    <span class="inline-block px-3 py-1 rounded-xl text-xs font-extrabold border ${j.color}">Kompetensi Keahlian ${j.code}</span>
+                    <h3 class="font-display font-extrabold text-2xl text-pru-navy">${j.name}</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">${j.role}</p>
+                    <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-xs text-slate-600">
+                        <strong class="text-pru-navy block mb-1">Sinergi di Prudent Media 003:</strong>
+                        Siswa jurusan ${j.code} bekerja sama lintas divisi dengan jurusan lainnya untuk menghadirkan standar produksi kreatif setara industri profesional.
+                    </div>
+                </div>
+            `;
+            openModal();
+        }
+
+        function openQuickModal(type) {
+            const modalBox = document.getElementById('modal-box');
+            modalBox.classList.remove('max-w-3xl');
+            modalBox.classList.add('max-w-lg');
+
+            const modalContent = document.getElementById('modal-content');
+            if (type === 'checklist') {
+                const items = [
+                    "Datang tepat waktu sebelum 07.30 WIB & sudah siap bekerja",
+                    "Mengisi jam datang absensi kantor",
+                    "Berpakaian rapih sesuai instruksi & memakai Name Tag",
+                    "Membersihkan dan merapihkan ruangan kantor",
+                    "Melakukan sholawat pagi bersama tim",
+                    "Menerapkan 5S (Salam, Sapa, Senyum, Sopan, Santun)"
+                ];
+                modalContent.innerHTML = `
+                    <div class="space-y-4">
+                        <div>
+                            <span class="inline-block px-3 py-1 rounded-full bg-pru-lime/20 text-emerald-800 text-xs font-bold mb-2">Portal Internal Staf</span>
+                            <h3 class="font-display font-extrabold text-xl text-pru-navy">Ceklis Kesiapan Kerja Harian</h3>
+                            <p class="text-xs text-slate-500 mt-1">Pastikan seluruh standar SOP & Budaya Kantor Prudent Media 003 terpenuhi hari ini.</p>
+                        </div>
+                        <div class="space-y-2.5" id="checklist-items">
+                            ${items.map((text) => `
+                                <label class="flex items-start gap-3 p-3 rounded-2xl bg-slate-50 hover:bg-slate-100 border border-slate-200 cursor-pointer transition">
+                                    <input type="checkbox" onchange="updateChecklistProgress()" class="sop-check mt-0.5 w-4 h-4 rounded text-pru-cyan focus:ring-pru-cyan">
+                                    <span class="text-sm font-medium text-slate-700">${text}</span>
+                                </label>
+                            `).join('')}
+                        </div>
+                        <div class="p-3.5 rounded-2xl bg-pru-navy text-white flex items-center justify-between">
+                            <span class="text-xs font-semibold">Kesiapan Operasional Anda:</span>
+                            <span id="checklist-score" class="font-display font-extrabold text-sm text-pru-lime">0 / ${items.length} Selesai</span>
+                        </div>
+                    </div>
+                `;
+            } else if (type === 'inquiry') {
+                modalContent.innerHTML = `
+                    <form onsubmit="submitInquiry(event)" class="space-y-4">
+                        <div>
+                            <span class="inline-block px-3 py-1 rounded-full bg-pru-cyan/15 text-pru-cyan text-xs font-bold mb-2">Layanan Kreatif</span>
+                            <h3 class="font-display font-extrabold text-xl text-pru-navy">Ajukan Permintaan Proyek</h3>
+                            <p class="text-xs text-slate-500 mt-1">Kirimkan kebutuhan desain, dokumentasi, atau publikasi ke tim Prudent Media 003.</p>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Nama Pemohon / Unit / Kelas</label>
+                            <input type="text" required placeholder="Contoh: OSIS SMK Prudent School" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-pru-cyan">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Kategori Layanan</label>
+                            <select class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-pru-cyan">
+                                <option>Desain Grafis & Poster (Divisi Creative)</option>
+                                <option>Dokumentasi Foto & Video Event (Creative & Humas)</option>
+                                <option>Publikasi Media Sosial & Promosi (Marketing)</option>
+                                <option>Dukungan Teknis & Sistem Digital (Divisi IT)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Deskripsi Singkat Kebutuhan</label>
+                            <textarea rows="3" required placeholder="Jelaskan detail proyek dan tenggat waktu..." class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-pru-cyan"></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-3 rounded-xl bg-pru-navy hover:bg-pru-cyan text-white font-bold text-sm transition">
+                            Kirim Permintaan ke Prudent Media 003
+                        </button>
+                    </form>
+                `;
+            }
+            openModal();
+        }
+
+        function updateChecklistProgress() {
+            const checks = document.querySelectorAll('.sop-check');
+            const checked = document.querySelectorAll('.sop-check:checked').length;
+            const scoreEl = document.getElementById('checklist-score');
+            if (scoreEl) {
+                scoreEl.textContent = `${checked} / ${checks.length} Selesai`;
+                if (checked === checks.length) {
+                    showToast('Luar biasa! Anda siap bekerja sesuai SOP Prudent Media 003.');
+                }
+            }
+        }
+
+        function submitInquiry(e) {
+            e.preventDefault();
+            closeModal();
+            showToast('Permintaan proyek tercatat! Silakan konfirmasi via WhatsApp (+62) 877-7125-0030.');
+        }
+
+        function openModal() {
+            const modal = document.getElementById('app-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            lucide.createIcons();
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('app-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // Close modal on backdrop click
+        document.getElementById('app-modal').addEventListener('click', function(e) {
+            if (e.target === this) closeModal();
+        });
+
+        // ==========================================
+        // 4. POLICY TABS & FILTERS
+        // ==========================================
+        function switchPolicyTab(tab) {
+            const btnSop = document.getElementById('tab-btn-sop');
+            const btnBudaya = document.getElementById('tab-btn-budaya');
+            const panelSop = document.getElementById('panel-sop');
+            const panelBudaya = document.getElementById('panel-budaya');
+
+            if (tab === 'sop') {
+                btnSop.className = 'px-5 sm:px-7 py-2.5 rounded-xl text-sm font-bold bg-pru-navy text-white shadow-sm transition';
+                btnBudaya.className = 'px-5 sm:px-7 py-2.5 rounded-xl text-sm font-bold text-slate-600 hover:text-pru-navy transition';
+                panelSop.classList.remove('hidden');
+                panelBudaya.classList.add('hidden');
+            } else {
+                btnBudaya.className = 'px-5 sm:px-7 py-2.5 rounded-xl text-sm font-bold bg-pru-navy text-white shadow-sm transition';
+                btnSop.className = 'px-5 sm:px-7 py-2.5 rounded-xl text-sm font-bold text-slate-600 hover:text-pru-navy transition';
+                panelBudaya.classList.remove('hidden');
+                panelSop.classList.add('hidden');
+            }
+        }
+
+        function resetOrgFilter() {
+            activeFilter = 'all';
+            searchQuery = '';
+            document.getElementById('member-search').value = '';
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.className = btn.dataset.filter === 'all'
+                    ? 'filter-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-pru-navy text-white whitespace-nowrap transition'
+                    : 'filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 whitespace-nowrap transition';
+            });
+            renderOrganization();
+        }
+
+        // ==========================================
+        // 5. LIVE WIB OPERATIONAL STATUS CLOCK
+        // ==========================================
+        function updateOperationalStatus() {
+            const now = new Date();
+            // Convert current time to Asia/Jakarta (WIB)
+            const wibString = now.toLocaleString('en-US', { timeZone: 'Asia/Jakarta' });
+            const wibDate = new Date(wibString);
+
+            const day = wibDate.getDay(); // 0 = Sun, 6 = Sat
+            const hours = wibDate.getHours();
+            const minutes = wibDate.getMinutes();
+            const totalMinutes = hours * 60 + minutes;
+
+            const timeFormatted = `${String(hours).padStart(2, '0')}:${String(minutes).padStart(2, '0')} WIB`;
+            const clockEl = document.getElementById('wib-clock');
+            if (clockEl) clockEl.textContent = timeFormatted;
+
+            let statusText = '';
+            let badgeClass = '';
+
+            if (day === 0 || day === 6) {
+                statusText = 'Sabtu–Minggu: Jadwal WFH';
+                badgeClass = 'bg-amber-50 text-amber-800 border-amber-200';
+            } else if (totalMinutes >= 720 && totalMinutes < 780) {
+                // 12:00 - 13:00 WIB
+                statusText = 'Jam Istirahat (12.00–13.00)';
+                badgeClass = 'bg-sky-50 text-sky-700 border-sky-200';
+            } else if (totalMinutes >= 450 && totalMinutes < 960) {
+                // 07:30 - 16:00 WIB
+                statusText = 'Kantor Aktif (07.30–16.00)';
+                badgeClass = 'bg-emerald-50 text-emerald-700 border-emerald-200';
+            } else {
+                statusText = 'Di Luar Jam Kantor (07.30–16.00)';
+                badgeClass = 'bg-slate-100 text-slate-600 border-slate-200';
+            }
+
+            const desktopBadge = document.getElementById('live-status-badge');
+            const desktopText = document.getElementById('live-status-text');
+            const mobileText = document.getElementById('mobile-status-text');
+
+            if (desktopBadge && desktopText) {
+                desktopBadge.className = `hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-semibold border ${badgeClass}`;
+                desktopText.textContent = statusText;
+            }
+            if (mobileText) {
+                mobileText.textContent = `${statusText} • ${timeFormatted}`;
+            }
+        }
+
+        // ==========================================
+        // 6. CLIPBOARD & TOAST NOTIFICATION
+        // ==========================================
+        function copyText(text, label) {
+            const tempInput = document.createElement('input');
+            tempInput.value = text;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+            showToast(`${label} (${text}) berhasil disalin!`);
+        }
+
+        let toastTimeout;
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            const toastMsg = document.getElementById('toast-message');
+            toastMsg.textContent = msg;
+            toast.classList.remove('hidden');
+            toast.classList.add('flex');
+
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('flex');
+            }, 3200);
+        }
+
+        // ==========================================
+        // 7. INITIALIZATION
+        // ==========================================
+        document.addEventListener('DOMContentLoaded', () => {
+            renderJurusan();
+            renderOrganization();
+            renderBudaya();
+            updateOperationalStatus();
+            setInterval(updateOperationalStatus, 30000);
+            lucide.createIcons();
+
+            // Mobile Menu Toggle
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            document.querySelectorAll('.mobile-link').forEach(link => {
+                link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+            });
+
+            // Division Filter Event Listeners
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    activeFilter = btn.dataset.filter;
+                    document.querySelectorAll('.filter-btn').forEach(b => {
+                        b.className = 'filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 whitespace-nowrap transition';
+                    });
+                    btn.className = 'filter-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-pru-navy text-white whitespace-nowrap transition';
+                    renderOrganization();
+                });
+            });
+
+            // Search Input Event Listener
+            document.getElementById('member-search').addEventListener('input', (e) => {
+                searchQuery = e.target.value;
+                renderOrganization();
+            });
+        });
+    </script>
+</body>
+</html>
